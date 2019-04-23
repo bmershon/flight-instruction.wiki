@@ -6,7 +6,7 @@
 
 - [Bob Wander's Learning to Fly Gliders](http://www.bobwander.com/Aboutbob.html)
 
-## Lesson 1: The Basics of Glider Flight
+## 1: The Basics of Glider Flight
 
 ### Lesson
 
@@ -20,7 +20,7 @@ Demonstrate how the primary flight controls can change the aircraft's attitude i
 
 You can explain and demonstrate the effect of each of the primary flight controls in a glider.
 
-## Secondary Flight Controls
+## 2. Secondary Flight Controls
 
 ### Lesson
 
@@ -44,7 +44,7 @@ After the instructor releases the tow rope (or winch launch has been completed),
 
 You can describe and demonstrate how to properly use trim, airbrakes, divebrakes, and flaps if your glider is equipped with flaps. It is entirely possible you will fly several different gliders before encountering a ship that is flap-equipped!
 
-## Pre-Flight and Ground Handling
+## 3: Pre-Flight and Ground Handling
 
 ### Lesson
 
