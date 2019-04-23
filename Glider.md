@@ -4,8 +4,8 @@
 
 ## Also, consider these books
 
-- [Bob Wander's Learning to Fly Gliders](http://www.bobwander.com/Aboutbob.html)
-- [Bob Wander's Speeds to Fly](https://www.cumulus-soaring.com/books/Wander/GliderPolars.htm)
+- [Bob Wander's _Learning to Fly Gliders_](http://www.bobwander.com/Aboutbob.html)
+- [Bob Wander's _Glider Polars and Speeds to Fly_](https://www.cumulus-soaring.com/books/Wander/GliderPolars.htm)
 
 ## 1: The Basics of Glider Flight
 
