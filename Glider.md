@@ -44,7 +44,7 @@ After the instructor releases the tow rope (or winch launch has been completed),
 
 You can describe and demonstrate how to properly use trim, airbrakes, divebrakes, and flaps if your glider is equipped with flaps. It is entirely possible you will fly several different gliders before encountering a ship that is flap-equipped!
 
-## 3: Paperwork and Studying _Your_ Glider
+## 3: Paperwork, Pre-Flight, and Handling the Glider
 
 ### Lesson
 
@@ -53,6 +53,7 @@ Now it is time for you to take responsibility in preparing to fly the glider.
 You will need:
 
 - A glider, and time to tour the cockpit in greater depth than you had in previous lessons where we simply dove right into flying.
+- TIME to spend before any flying you are planning on to pre-flight your glider with the help of your instructor.
 - A glider manual for the glider you will be flying.
 - The airworthiness certificate, registration, operating limitations, and weight and balance information for your glider.
 - Ballast for your glider (this may have been taken care of by your instructor in previous lessons without you having to worry about this!).
@@ -62,6 +63,8 @@ You will need:
 
 In this lesson, you will review the paperwork that is necessary to ensure your aircraft is legal and safe to fly. In addition, you will learn where to look for important information regarding the operating limitations of your aircraft, which includes the way weight is distributed as well as the speeds at which you should fly.
 
+You will learn how to pre-flight your aircraft with the assistance of your instructor. You will be taught how to move the glider to the runway as well as how to properly stow the aircraft and tie it down when you are done flying.
+
 ### Procedure
 
 Your instructor will begin by helping you go through pre-flight checklists to ensure the aircraft is "airworthy." Your instructor will show you where to find important information that must be kept in the glider at all times, how to interpret that information, and what to do when pilot weights fall outside of prescribed ranges of operating.
@@ -70,7 +73,11 @@ This lesson should be encountered early on in your training and will be reinforc
 
 ### Common Errors
 
-Failure to study the aircraft's flight manual, leading to unfamiliarity with speeds to fly, weight and balance considerations, and other information that can only be learned by digging through paperwork before flying.
+- Failure to study the aircraft's flight manual, leading to unfamiliarity with speeds to fly, weight and balance considerations, and other information that can only be learned by digging through paperwork before flying.
+- Improper handling of control surfaces and other fragile components.
+- Failure to perform a positive control check.
+- Failure to follow a checklist while pre-flighting the aircraft.
+- Failure to properly tie the aircraft down when you are done flying.
 
 ### Completion Standard
 
@@ -78,3 +85,62 @@ You should be able to describe:
 
 - Requirements that the glider must meet to be legal to fly and able to be considered airworthy.
 - Speeds to fly for the glider you will be flying, including stall speed, minimum sinking speed, and best Lift/Drag speed.
+
+You should be able to follow the pre-flight checklist carefully on your own and ensure your plane is safe to fly (i.e. your glider is "airworthy").
+
+## 4. Flight Instruments
+
+### Lesson
+
+Up until this point, we have been focused on flying by looking out the window. We always want to look out the window, but there is some information to be gained from quick glances inside the cockpit. You will learn how to interpret the airspeed indicator, the altimeter, the compass, the variometer, and the yaw string.
+
+### Purpose
+
+You will learn to fly with *precision* and know how high you are, how fast you are going, and how to adjust your control inputs to precisely fly your glider.
+
+### Procedure
+
+The airspeed indicator, altimeter, variometer, compass, and yaw string will be shown to you on the ground. In flight, these instruments will be referenced and your instructor will help you interpret them as they change throughout your flight.
+
+- The airspeed indicator operates off of ram air pressure and is designed to indicate how fast the glider is moving through the air. Your instructor will explain a few subtle details regarding the accuracy of this instrument, as well as how it works internally.
+- The altimeter can inform you of your altitude above mean sea level (MSL), and by reference to the known elevation of the ground, your altitude above ground level (AGL).
+- The variometer tells you how fast you are climbing or descending. Your instructor can explain how exactly it works in your particular glider.
+- The compass tells you how you align with the magnetic field surrounding the Earth. How neat!
+- The yaw string is a piece of string attached to the canopy (or perhaps on the Pitot Tube on a glider that positions this directly in your field of vision). The string is a miniature wind sock telling you which way the air is coming from relative to your glider while in flight; this information can be used to ensure you are flying straight into the oncoming air while you fly. Wake up your feet, because it is your feet that must respond to the yaw string when it is pointing sideways!
+
+### Completion Standard
+
+You will be able to explain each of the instruments in your glider: how they work, what they tell you, and why they must be used in flight. Hopefully, as with all lessons, if time and money supports it, you will have been able to fly in addition to discussing the contents of this lesson on the ground.
+
+## 5. Glider Assembly and Disassembly
+
+### Lesson
+
+Assemble and disassemble a glider, even if it is not a glider you have been or will soon be flying.
+
+### Purpose
+
+If you are flying a Schweizer 2-33, it is likely you may never have the opportunity to assemble and disassemble your particular glider. Most fiberglass gliders, however, are designed for storage in slender trailers that can be easily towed to and from the airfield. These gliders are routinely "rigged" each day of flying and then tucked away safely in their trailers.
+
+You need to experience the rigging process so that you understand how to properly care for a glider and ensure it is correctly assembled before flight. If you end up owning a fancy fiberglass glider, or joining a club one day, you may find yourself rigging not only your glider, but also helping others to rig theirs each and every day you go out to fly.
+
+
+### Procedure
+
+Your instructor will guide you through the steps of taking a glider apart and putting a glider together. If you do not fly a glider that is assembled and disassembled regularly, you and your instructor may wait for a day when other club members are willing to allow you to observe their assembly and disassembly process.
+
+Your instructor will review how spar pins, attachment points, and control hookups work.
+
+It goes without saying that improperly attached controls can lead to a bad day.
+
+### Common Errors
+
+- Failure to use a checklist or consult the aircraft handbook.
+- Failure to complete a positive control check after the glider has been rigged.
+- Failure to avoid distractions or ensure that the glider can be rigged without interruption.
+- Failure to listen carefully to instructions or properly handle a glider with which you are not familiar (if in doubt, ask whomever you are helping to rig their glider, because gliders can be expensive and nobody wants to see their toy get damaged!).
+
+### Completion Standard
+
+- You will be able to describe how to go about rigging your glider, or any glider with which you are not familiar.
+- You will know how to inspect important attachment points and control hookups as well as perform a positive control check.
