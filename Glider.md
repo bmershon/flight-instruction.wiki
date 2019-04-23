@@ -1,10 +1,11 @@
-## Download/Buy These Books
+## Download or buy these books
 
 - [FAA Glider Flying Handbook [PDF]](https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft/glider_handbook/media/faa-h-8083-13a.pdf)
 
-## Also, Consider These Books
+## Also, consider these books
 
 - [Bob Wander's Learning to Fly Gliders](http://www.bobwander.com/Aboutbob.html)
+- [Bob Wander's Speeds to Fly](https://www.cumulus-soaring.com/books/Wander/GliderPolars.htm)
 
 ## 1: The Basics of Glider Flight
 
