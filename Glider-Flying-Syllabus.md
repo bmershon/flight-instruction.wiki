@@ -1,3 +1,7 @@
+_This syllabus suggests the general path you and your instructor (maybe me!) will take in order for you to learn how to fly gliders. The assumption is that you are not a pilot, but you that you do wish to become one._
+
+_If you are reading this as a private pilot, commercial pilot, or ATP with a few type ratings and a little bit of stick time in the Space Shuttle... and you have not managed to obtain your glider rating yet... you have come to the right place. Let's go glide. Depending on your previous experience, the syllabus that follows can be expedited as well as allowed to progress a leisurely pace to suit your time, comfort, and wallet._
+
 ## Download or buy these books
 
 - [The FAA's FREE _Glider Flying Handbook_ [PDF]](https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft/glider_handbook/media/faa-h-8083-13a.pdf)
@@ -6,10 +10,6 @@
 
 - [Bob Wander's _Learning to Fly Gliders_](http://www.bobwander.com/Aboutbob.html)
 - [Bob Wander's _Glider Polars and Speeds to Fly_](https://www.cumulus-soaring.com/books/Wander/GliderPolars.htm)
-
-_This syllabus suggests the general path you and your instructor (maybe me!) will take in order for you to learn how to fly gliders. The assumption is that you are not a pilot, but you that you do wish to become one._
-
-_If you are reading this as a private pilot, commercial pilot, or ATP with a few type ratings and a little bit of stick time in the Space Shuttle... and you have not managed to obtain your glider rating yet... you have come to the right place. Let's go glide. Depending on your previous experience, the syllabus that follows can be expedited as well as allowed to progress a leisurely pace to suit your time, comfort, and wallet._
 
 ## 1: The Basics of Glider Flight
 
