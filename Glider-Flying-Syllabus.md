@@ -1,6 +1,6 @@
 _This syllabus suggests the general path you and your instructor (maybe me!) will take in order for you to learn how to fly gliders. The assumption is that you are not a pilot, but you that you do wish to become one._
 
-_If you are reading this as a private pilot, commercial pilot, or ATP with a dozen type ratings and a little bit of stick time in the Space Shuttle... and you have not managed to obtain your glider rating yet... you have come to the right place. Let's go glide. Depending on your previous experience, the syllabus that follows can be expedited as well as allowed to progress a leisurely pace to suit your time, comfort, and wallet._
+_If you are reading this as a student pilot, private pilot, commercial pilot, or ATP with a dozen type ratings and a little bit of stick time in the Space Shuttle... and you have not managed to obtain your glider rating yet... you have come to the right place. Let's go glide. Depending on your previous experience, the syllabus that follows can be expedited as well as allowed to progress a leisurely pace to suit your time, comfort, and wallet._
 
 Brooks Mershon
 
