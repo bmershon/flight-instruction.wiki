@@ -11,7 +11,7 @@ _If you are reading this as a student pilot, private pilot, commercial pilot, or
 - [Bob Wander's _Learning to Fly Gliders_](http://www.bobwander.com/Aboutbob.html)
 - [Bob Wander's _Glider Polars and Speeds to Fly_](https://www.cumulus-soaring.com/books/Wander/GliderPolars.htm)
 
-## 1: The Basics of Glider Flight
+## 1: The basics of glider flight
 
 ### Lesson
 
@@ -21,11 +21,11 @@ Introduction to the flight controls, including the ailerons, elevator, and rudde
 
 Demonstrate how the primary flight controls can change the aircraft's attitude in flight.
 
-### Completion Standard
+### Completion standard
 
 You can explain and demonstrate the effect of each of the primary flight controls in a glider.
 
-## 2. Secondary Flight Controls
+## 2. Secondary flight controls
 
 ### Lesson
 
@@ -39,17 +39,17 @@ Introduction of the flight controls that remain after the ailerons, elevator, an
 
 After the instructor releases the tow rope (or winch launch has been completed), your instructor will demonstrate how elevator trim can be used to relieve constant control pressure on the glider's stick. Trim will be explained as a tool that can reduce pilot workload. Airbrakes or divebrakes, depending on which form of device your glider is equipped with will be opened and their effect on the aircraft's speed, rate of descent, and pitch attitude will be demonstrated. If flaps are equipped, your instructor will demonstrate how flaps affect the performance of the glider.
 
-### Common Errors
+### Common errors
 
 - Neglecting to reset trim when appropriate.
 - Failure to ensure airbrakes are operating correctly by looking out at each wing.
 - Failure to lock airbrakes when they are closed when you are finished operating them.
 
-### Completion Standard
+### Completion standard
 
 You can describe and demonstrate how to properly use trim, airbrakes, divebrakes, and flaps if your glider is equipped with flaps. It is entirely possible you will fly several different gliders before encountering a ship that is flap-equipped!
 
-## 3: Paperwork, Pre-Flight, and Handling the Glider on the Ground
+## 3: Paperwork, pre-flight, and handling the glider on the ground
 
 ### Lesson
 
@@ -76,7 +76,7 @@ Your instructor will begin by helping you go through pre-flight checklists to en
 
 This lesson should be encountered early on in your training and will be reinforced during subsequent flights. Sufficient time should be budgeted to go through pre-flight procedures without feeling rushed towards quickly getting to the fun flying part of flight training.
 
-### Common Errors
+### Common errors
 
 - Failure to study the aircraft's flight manual, leading to unfamiliarity with speeds to fly, weight and balance considerations, and other information that can only be learned by digging through paperwork before flying.
 - Improper handling of control surfaces and other fragile components.
@@ -84,7 +84,7 @@ This lesson should be encountered early on in your training and will be reinforc
 - Failure to follow a checklist while pre-flighting the aircraft.
 - Failure to properly tie the aircraft down when you are done flying.
 
-### Completion Standard
+### Completion standard
 
 You should be able to describe:
 
@@ -93,7 +93,7 @@ You should be able to describe:
 
 You should be able to follow the pre-flight checklist carefully on your own and ensure your plane is safe to fly (i.e. your glider is "airworthy").
 
-## 4. Flight Instruments
+## 4. Flight instruments
 
 ### Lesson
 
@@ -113,11 +113,11 @@ The airspeed indicator, altimeter, variometer, compass, and yaw string will be s
 - The compass tells you how you align with the magnetic field surrounding the Earth. How neat!
 - The yaw string is a piece of string attached to the canopy (or perhaps on the Pitot Tube on a glider that positions this directly in your field of vision). The string is a miniature wind sock telling you which way the air is coming from relative to your glider while in flight; this information can be used to ensure you are flying straight into the oncoming air while you fly. Wake up your feet, because it is your feet that must respond to the yaw string when it is pointing sideways!
 
-### Completion Standard
+### Completion standard
 
 You will be able to explain each of the instruments in your glider: how they work, what they tell you, and why they must be used in flight. Hopefully, as with all lessons, if time and money supports it, you will have been able to fly in addition to discussing the contents of this lesson on the ground.
 
-## 5. Glider Assembly and Disassembly
+## 5. Glider assembly and disassembly
 
 ### Lesson
 
@@ -138,14 +138,14 @@ Your instructor will review how spar pins, attachment points, and control hookup
 
 It goes without saying that improperly attached controls can lead to a bad day.
 
-### Common Errors
+### Common errors
 
 - Failure to use a checklist or consult the aircraft handbook.
 - Failure to complete a positive control check after the glider has been rigged.
 - Failure to avoid distractions or ensure that the glider can be rigged without interruption.
 - Failure to listen carefully to instructions or properly handle a glider with which you are not familiar (if in doubt, ask whomever you are helping to rig their glider, because gliders can be expensive and nobody wants to see their toy get damaged!).
 
-### Completion Standard
+### Completion standard
 
 - You will be able to describe how to go about rigging your glider, or any glider with which you are not familiar.
 - You will know how to inspect important attachment points and control hookups as well as perform a positive control check.
