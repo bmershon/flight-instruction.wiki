@@ -17,9 +17,13 @@ _If you are reading this as a student pilot, private pilot, commercial pilot, or
 
 Introduction to the flight controls, including the ailerons, elevator, and rudder.
 
+Explore the wonder of silently soaring in a glider (or sailplane).
+
 ### Purpose
 
 Demonstrate how the primary flight controls can change the aircraft's attitude in flight.
+
+Have a lot of fun.
 
 ### Completion standard
 
