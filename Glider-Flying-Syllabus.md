@@ -7,6 +7,8 @@
 - [Bob Wander's _Learning to Fly Gliders_](http://www.bobwander.com/Aboutbob.html)
 - [Bob Wander's _Glider Polars and Speeds to Fly_](https://www.cumulus-soaring.com/books/Wander/GliderPolars.htm)
 
+_This syllabus suggests the general path you and your instructor (maybe me!) will take in order for you to learn how to fly gliders. The assumption is that you are not a pilot, but you will become one. If you are reading this as a private pilot, commercial pilot, or ATP with a few type ratings and a little bit of stick time in the Space Shuttle, but you still haven't gotten your glider rating yet... you have come to the right place._
+
 ## 1: The Basics of Glider Flight
 
 ### Lesson
