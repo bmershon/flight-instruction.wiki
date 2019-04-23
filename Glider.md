@@ -44,7 +44,7 @@ After the instructor releases the tow rope (or winch launch has been completed),
 
 You can describe and demonstrate how to properly use trim, airbrakes, divebrakes, and flaps if your glider is equipped with flaps. It is entirely possible you will fly several different gliders before encountering a ship that is flap-equipped!
 
-## 3: Pre-Flight and Ground Handling
+## 3: Paperwork and Learning About _Your _Glider
 
 ### Lesson
 
