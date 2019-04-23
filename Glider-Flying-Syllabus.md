@@ -153,3 +153,62 @@ It goes without saying that improperly attached controls can lead to a bad day.
 
 - You will be able to describe how to go about rigging your glider, or any glider with which you are not familiar.
 - You will know how to inspect important attachment points and control hookups as well as perform a positive control check.
+
+## 6. Looking for Traffic
+
+### Lesson
+
+Using your eyeballs to find other planes and avoid putting two planes in the same exact places in the sky.
+
+### Purpose
+
+It certainly is a big sky, but it is also possible to get into trouble if you are not scanning for traffic while putting around the sky in your glider. Your instructor will teach you techniques for looking out for other traffic, as well as what to do when you sense an impending collision. 
+
+### Procedure
+
+Your instructor will explain how to scan the sky in sectors, allowing your eye to sense motion by fixing your gaze at fixed intervals when looking from side to side out your cockpit window. Your instructor will discuss properties of your peripheral vision and explain how best to maintain vigilance in the air.
+
+Your instructor will also explain what you can do to maneuver when you feel your current course would lead to a collision with another aircraft.
+
+## Common errors
+
+- Focusing inside the cockpit or forgetting to look around and clear turns.
+
+### Completion standard
+
+You can explain your effective strategies for scanning for traffic, explain how you clear your turns and airspace around you especially before maneuvering, and explain how to maneuver in the event you suspect you are on a collision course with another aircraft (not necessarily a glider!).
+
+## 7. Flying in a straight line and performing shallow turns
+
+### Lesson
+
+Fly straight, and turn gently.
+
+### Purpose
+
+You can't maneuver around before you learn to fly in a straight line. And you can't simply fly in a straight line all day!
+
+### Procedure
+
+After releasing from tow, your instructor will demonstrate adverse yaw by turning the glider both with and without using rudder to ensure the aircraft flies coordinated. When the aircraft is coordinated, the yaw string should be straight. When the yaw string is not straight, you are either skidding or slipping and your instructor will explain in the air and on the ground the difference between these two forms of non-coordinated flight. You will follow the instructor on the controls to see how he or she uses feet along with hands on the stick to bank the aircraft and begin turning in a shallow bank before returning again to level flight.
+
+Your instructor will demonstrate how pitch an be adjusted to change airspeed while flying straight, as well as while following a shallow banked turn.
+
+Reference to the airspeed indicator will be made both during straight flight and shallow banked turns.
+
+### Common errors
+
+- Not using feet to control rudders, or being too aggressive with rudder inputs.
+- Flying a turn a too steep of an angle.
+- Holding onto the stick so tightly that the control pressures cannot be easily felt, leading to over-controlling the glider.
+- Fixating on the yaw string, rather than taking in that information while focusing primarily on the horizon and whatever else is happening in the air around the glider.
+- Fixating on cockpit instruments during turns.
+
+### Completion Standard
+
+You will learn to look for traffic before beginning a turn, and learn how to divide your attention between looking outside the cockpit and glancing inside to read your flight instruments. You will learn to interpret the yaw string as well as predict how much rudder to use when rolling into and out of a turn so that your yaw string is nearly straight when you want it to be straight.
+
+If you drive a car, consider turning without looking in a glider to be just as silly as turning your car without first looking to ensure everything is clear!
+
+## 8. Medium Banked Turns
+
