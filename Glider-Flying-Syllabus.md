@@ -2,7 +2,7 @@ _This syllabus suggests the general path you and your instructor (maybe me!) wil
 
 _If you are reading this as a private pilot, commercial pilot, or ATP with a few type ratings and a little bit of stick time in the Space Shuttle... and you have not managed to obtain your glider rating yet... you have come to the right place. Let's go glide. Depending on your previous experience, the syllabus that follows can be expedited as well as allowed to progress a leisurely pace to suit your time, comfort, and wallet._
 
-- Brooks Mershon
+Brooks Mershon
 
 ## Download or buy these books
 
