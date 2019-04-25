@@ -314,3 +314,31 @@ After releasing from tow, the instructor will ensure you properly clear for traf
 ### Completion standard
 
 You will have completed the lesson when you can clear for traffic before each turn, roll into a steep turn with proper rudder coordination, maintain pitch and bank control throughout the steep turn, and roll out within 10 degrees of your target heading. It is a good idea to use easy visual landmarks such as the grid lines of perpendicular roads, if available.
+
+## Slow flight
+
+### Lesson
+
+Fly at minimum controllable airspeed.
+
+### Purpose
+
+Learning to fly right up to the stall without stalling the aircraft helps you to fully understand the flight envelope of your glider. At minimum controllable airspeed, load factor cannot be allowed to exceed much more than the basic 1G load needed to maintain level flight. Turns must be deliberate and shallow, and ailerons must be used carefully in order to avoid stalling a wing and entering a spin. Warnings of an impending stall must be noticed and responded to appropriately to avoid stalling the glider.
+
+### Procedure
+
+Your instructor will have you release from tow, clear the area, and then slow the glider down while trimming it to fly just above stall speed. You will review warning signs of a stall with your instructor, and when you feel ready, you will be instructed to make shallow turns at minimum controllable airspeed (MCA).
+
+### Common errors
+
+- Forgetting to clear turns before beginning maneuvers.
+- Failure to use trim to make your life easier!
+- Failure to slow the glider to MCA.
+- Banking too steeply or using ailerons excessively to level wings. Your instructor can describe on the ground how certain aerodynamic effects of using ailerons near the critical angle attack can stall your wing asymmetrically, leading to a potential for a spin.
+
+### Completion standard
+
+You have successfully completed this lesson when you can remember to clear the area and competently maintain pitch and bank control while flying at MCA. You learn to maintain level wings with the rudder while flying at MCA, rather than using ailerons to "pick up a low wing."
+
+## Stalls from Coordinated Turns
+
