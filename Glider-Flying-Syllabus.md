@@ -233,5 +233,60 @@ Your instructor will ensure that you properly clear the area for other traffic, 
 
 ### Completion standard
 
-You are able to demonstrate your ability to always clear turns. You fly coordinated during medium banked turns and are able to interpret yaw string information as well as predict when rudder will be needed. You maintain proper target pitch attitude and airspeed throughout medium banked turns without corrections from your instructor. You are excitedely awaiting the day you begin trying _steep_ banked turns!
+You are able to demonstrate your ability to always clear turns. You fly coordinated during medium banked turns and are able to interpret yaw string information as well as predict when rudder will be needed. You maintain proper target pitch attitude and airspeed throughout medium banked turns without corrections from your instructor. You are eagerly awaiting the day you begin trying _steep_ banked turns!
 
+## Area familiarization and situational awareness
+
+## Lesson
+
+Learn to consider landmarks around your airport, how to easily locate the field, where to look for wind information, and how to ensure you do not become hopelessly blown downwind of your airport.
+
+### Purpose
+
+Up until this point, you may have been blindly trusting your instructor to keep you in a safe box near your airport and guide you home. Now you will learn to recognize landmarks to help you orient yourself around your home airport. Most crucially, you will learn to keep an eye on winds aloft so that you do not wander too far downwind only to find yourself unable to glide home!
+
+### Procedure
+
+Your instructor will point our local landmarks after tow release. You will learn to observe your ground track and note the apparent effect of wind on your glider, inferring the wind direction as you fly. You will begin to take responsibility for ensuring that you only fly within glide range of your airport, always considering the wind's direction and strength as well as your orientation to the runway from takeoff to landing.
+
+### Common errors
+
+- Forgetting to determine landmarks at your airport can leave you with few aids in the event you become "lost."
+- Ignoring the effect of wind on your glider and allowing yourself to drift too far downwind.
+
+### Completion standard
+
+The lesson is complete when you can describe prominent landmarks around the airport and demonstrate your ability to infer wind direction from observable ground features (such as a windsock or ripples on a body of water) as well as by considering your ground track.
+
+## Stalls
+
+### Lesson
+
+Stall the glider straight ahead.
+
+### Purpose
+
+With sufficient altitude, stalls are perfectly safe to demonstrate. At low altitude, stalls can ruin your day, either by developing into a spin or by forcing the glider to pitch down when there simply is not altitude to spare! To fly with confidence, we must know how to intuitively keep the wing flying and learn to instinctively recover when we have exceeded critical angles of attack. There are clues to listen to and your instructor will teach you how to avoid inadvertent stalls as well as recognize stalls as they are beginning to develop.
+
+## Procedure
+
+After releasing from tow, you will clear the area and your instructor will take over flight controls to demonstrate stalls. As you slow down, note the following warning signs of an impending stall:
+
+- stick back
+- nose high attitude
+- decreasing airspeed indication on your instrument panel
+- decreasing wind noise (and a change of pitch, usually!)
+- mushy controls with decreased effectiveness
+- buffeting from turbulence produced by your wing slamming into your tail
+
+You will observe and follow your instructors demonstration of bringing the aircraft into a stall as well as recovering to level flight. This will be repeated a few times. Then, it will be your turn to stall the aircraft and recover several times.
+
+### Common errors
+
+- Failure to clear traffic before this maneuver.
+- Forgetting the warning signs of a stall.
+- Moving the stick too far forward during the recovery process. We are breaking the stall, not performing aerobatics!
+
+### Completion standard
+
+As always, show proficiency in clearing the area. Don't be afraid to stall the plane. Talk through the warning signs of a stall as they become apparent, and recover with appropriate pitch control with minimum loss of altitude.
