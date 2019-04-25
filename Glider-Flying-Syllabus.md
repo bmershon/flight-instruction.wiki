@@ -212,3 +212,26 @@ If you drive a car, consider turning without looking in a glider to be just as s
 
 ## 8. Medium Banked Turns
 
+### Lesson
+
+Medium banked turns
+
+### Purpose
+
+To gradually expand your ability to judge proper control inputs for varying levels of coordinated entry to turns. Adverse yaw becomes more exaggerated the more aileron we use to roll into a turn. Turning in thermals in a glider requires the ability to perform turns in a tighter radius than can be achieved with shallow bank angles. Load factor increases as we demand more lift from the wing in steeper banked turns.
+
+### Procedure
+
+Your instructor will ensure that you properly clear the area for other traffic, then will demonstrate medium banked turns to the left and right while you follow on the flight controls. Special attention is directed towards coordination of rudder and ailerons while rolling into the turn and rolling out to level flight. Pressure on the stick in terms of pitch and roll will be felt and practiced to achieve adequate back pressure as well as avoid an over-banking tendency exhibited by many gliders.
+
+### Common errors
+
+- Failure to clear your turns.
+- Banking too steeply or allowing a bank to gradually increase by not providing proper over-banking correction.
+- Pulling back too hard or not hard enough on the stick to maintain constant airspeed throughout the turn.
+- Forgetting to reduce back pressure held on the stick when the glider is returned to straight and level flight.
+
+### Completion standard
+
+You are able to demonstrate your ability to always clear turns. You fly coordinated during medium banked turns and are able to interpret yaw string information as well as predict when rudder will be needed. You maintain proper target pitch attitude and airspeed throughout medium banked turns without corrections from your instructor. You are excitedely awaiting the day you begin trying _steep_ banked turns!
+
