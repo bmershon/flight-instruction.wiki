@@ -320,7 +320,7 @@ You will have completed the lesson when you can clear for traffic before each tu
 
 ### Lesson
 
-Fly at minimum controllable airspeed.
+Fly at minimum controllable airspeed. Turn at MCA with bank angles up to 15 degrees.
 
 ### Purpose
 
@@ -339,7 +339,7 @@ Your instructor will have you release from tow, clear the area, and then slow th
 
 ### Completion standard
 
-You have successfully completed this lesson when you can remember to clear the area and competently maintain pitch and bank control while flying at MCA. You learn to maintain level wings with the rudder while flying at MCA, rather than using ailerons to "pick up a low wing."
+You have successfully completed this lesson when you can remember to clear the area and competently maintain pitch and bank control while flying at MCA. You learn to maintain level wings with the rudder while flying at MCA, rather than using ailerons to "pick up a low wing." Maintain desired heading and bank angles +/- 10 degrees. Do not exceed 15 degrees bank if you can help it!
 
 ## Stalls from Coordinated Turns
 
