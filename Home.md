@@ -1,6 +1,6 @@
 ## Flight Instruction
 
-TODO
+[Glider Flying Syllabus]()
 
 Send email inquiries to mershon.aero@gmail.com
 
