@@ -5,6 +5,7 @@ _If you are reading this as a student pilot, private pilot, commercial pilot, or
 ## Download or buy these books
 
 - [The FAA's FREE _Glider Flying Handbook_ [PDF]](https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft/glider_handbook/media/faa-h-8083-13a.pdf)
+- [Private Pilot Practical Test Standards for Glider](https://www.faa.gov/training_testing/testing/test_standards/media/FAA-S-8081-22.pdf)
 
 ## Also, consider these books
 
