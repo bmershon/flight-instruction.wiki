@@ -1,6 +1,6 @@
 ## Flight Instruction
 
-[Glider Flying Syllabus]()
+[Glider Flying Syllabus](https://github.com/bmershon/flight-instruction/wiki/Glider-Flying-Syllabus)
 
 Send email inquiries to mershon.aero@gmail.com
 
