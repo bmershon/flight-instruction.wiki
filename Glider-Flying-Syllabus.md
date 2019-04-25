@@ -290,3 +290,27 @@ You will observe and follow your instructors demonstration of bringing the aircr
 ### Completion standard
 
 As always, show proficiency in clearing the area. Don't be afraid to stall the plane. Talk through the warning signs of a stall as they become apparent, and recover with appropriate pitch control with minimum loss of altitude.
+
+## Steep Bank Turns
+
+### Lesson
+
+Steep bank turns (over 45 degrees).
+
+### Purpose
+
+Small-diameter thermals necessitate turning steeply, giving up some sink rate (due to increased load factor and induced drag) in order to stay inside of a thermal. Additionally, to change the heading of a glider quickly you can turn at a steeper bank angle.
+
+### Procedure
+
+After releasing from tow, the instructor will ensure you properly clear for traffic and then take over flight controls. You will observe a demonstration while following on the controls of rolling to roughly 50 degrees of bank while staying coordinated. Note the higher stick pressure needed to produce sufficient lift to maintain airspeed during this maneuver. Unless otherwise stated, expect steep turns will involve a complete 360-degree circle, rolling out onto your starting heading. You will learn to learn out sufficiently early to ensure you do not continue to turn past your desired roll-out heading!
+
+### Common errors
+
+- Failure to clear turns.
+- Failure to add additional back pressure for the increased load factor demanded by a steep turn.
+- Forgetting to release back pressure upon returning to wings-level flight.
+
+### Completion standard
+
+You will have completed the lesson when you can clear for traffic before each turn, roll into a steep turn with proper rudder coordination, maintain pitch and bank control throughout the steep turn, and roll out within 10 degrees of your target heading. It is a good idea to use easy visual landmarks such as the grid lines of perpendicular roads, if available.
