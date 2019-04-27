@@ -446,3 +446,36 @@ A discussion of stalls, speeds to fly in rising air as well as sinking air, and 
 ### Completion standard
 
 You can enter, climb, and then shift your circle in which you are turning in order to stay in the thermal.
+
+## Speeds to fly
+
+### Lesson
+
+Choosing speeds to fly under varying conditions of lift, sink, headwinds, tailwinds, and gusty conditions.
+
+### Purpose
+
+It is all about making the wing do what you want it to do. Speed affects lift, drag, controls, and indirectly your ability to fly long enough or far enough to accomplish what you would like to do in your flight. Airspeed is important, and a bit of theory helps us out in regards to choosing appropriately speeds under different conditions.
+
+### Procedure
+
+Your instructor will brief you before your lesson and attempt to demonstrate what is discussed in flight:
+
+Tailwinds are good while cruising. Tailwinds increase your effective glide ratio during cruise.
+
+Headwinds are bad while cruising, because your effective glide ratio is decreased.
+
+Lift is good, and we can maximize the time during which we can benefit from lift by slowing down in lift (not stalling, but flying slower).
+
+Conversely, sinking air hurts our glide performance and we can speed up to hopefully minimize our loss of altitude while cruising through sinking air.
+
+Gusty conditions, particularly in the landing pattern, may cause increases and decreases of airspeed which may or may not place us in a position of stalling our glider. A solution to this problem is to fly the glider slightly faster in gusty conditions. Roughly half the gust factor can be added and this is a situation you will revisit later in your training once you are flying the glider in the landing pattern. For example, if the wind is blowing 10 knots and gusting to 18 knots, we can consider adding 4 knots to whatever pattern speeds we fly to be a safeguard against adverse effects of gusty winds.
+
+### Common errors
+
+- Flying too slowly in sink is a big one. It is tempting to want to stretch performance by pulling up and not increasing your sink rate, but your primary problem is not your sink rate, but rather the fact you are _in_ sinking air and need to find a way to _not_ be in sinking air.
+- Flying too slowly in headwinds while cruising.
+
+### Completion standard
+
+When you can explain to your instructor the various conditions and speeds to fly in your glider for each condition discussed in this lesson, you will be ready to continue looking for real-world conditions in which to demonstrate your understanding of "speeds to fly" in gliding. When you encounter sink, speed up, and your instructor will be impressed!
