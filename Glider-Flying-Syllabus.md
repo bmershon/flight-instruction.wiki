@@ -480,7 +480,7 @@ Gusty conditions, particularly in the landing pattern, may cause increases and d
 
 When you can explain to your instructor the various conditions and speeds to fly in your glider for each condition discussed in this lesson, you will be ready to continue looking for real-world conditions in which to demonstrate your understanding of "speeds to fly" in gliding. When you encounter sink, speed up, and your instructor will be impressed!
 
-## Takeoff and Aerotow
+## Takeoff Checklist
 
 ### Lesson 
 
@@ -510,3 +510,13 @@ You should memorize the following, and ideally be able to reference this on a wr
 ### Completion standard
 
 You will have completed this lesson when you can successfully run through the checklist (from memory if necessary) without prompting from your instructor.
+
+## Intro to Aerotow
+
+### Lesson
+
+You will learn to fly the plane behind a tow plane, using elevator, ailerons, and rudder to maintain position.
+
+### Purpose
+
+You will learn to stay in place behind the tow plane on tow while climbing straight and level, as well as during turns.
