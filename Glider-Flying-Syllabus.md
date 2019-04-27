@@ -479,3 +479,34 @@ Gusty conditions, particularly in the landing pattern, may cause increases and d
 ### Completion standard
 
 When you can explain to your instructor the various conditions and speeds to fly in your glider for each condition discussed in this lesson, you will be ready to continue looking for real-world conditions in which to demonstrate your understanding of "speeds to fly" in gliding. When you encounter sink, speed up, and your instructor will be impressed!
+
+## Takeoff and Aerotow
+
+### Lesson 
+
+Learn to use takeoff checklists and prepare for flight, including briefing emergency procedures (rope break!).
+
+### Purpose
+
+You should memorize the following, and ideally be able to reference this on a written placard in your glider:
+
+- Altimiter set.
+- Airbrakes closed and locked (guard on takeoff).
+- Belts on and secured.
+- Canopy closed and latched.
+- Controls free and correct, trim set for takeoff, controls positioned correctly for present winds.
+- Cable connected to towhook and inspected.
+- Direction of wind noted.
+- Emergency plan discussed or known, and winds taken into account for how they may effect your plan.
+
+### Common errors 
+
+- Failure to memorize the checklist, or use it at all!
+- Closing canopy without locking it.
+- Forgetting to adjust elevator trim.
+- Forgetting to close and lock airbrakes after checking them.
+- Forgetting to check your passenger's belts and canopy/door.
+
+### Completion standard
+
+You will have completed this lesson when you can successfully run through the checklist (from memory if necessary) without prompting from your instructor.
