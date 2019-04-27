@@ -341,5 +341,108 @@ Your instructor will have you release from tow, clear the area, and then slow th
 
 You have successfully completed this lesson when you can remember to clear the area and competently maintain pitch and bank control while flying at MCA. You learn to maintain level wings with the rudder while flying at MCA, rather than using ailerons to "pick up a low wing." Maintain desired heading and bank angles +/- 10 degrees. Do not exceed 15 degrees bank if you can help it!
 
-## Stalls from Coordinated Turns
+## Turning Stalls
 
+### Lesson
+
+Stalls will be made while the glider is turning at various angles of bank.
+
+### Purpose
+
+When you are turning, you may or may not be in coordinated flight and if you exceed the angle of attack in your glider, you may stall in a coordinated or uncoordinated fashion. Additionally, when turning at higher angles of bank, the load factor of your glider will bring about the possibility of an "accelerated stall" in which you stall at an airspeed higher than you would stall if you were in straight and level flight.
+
+### Procedure
+
+Your instructor will have you clear the area after releasing from tow. You will follow on the flight controls while your instructor demonstrates a stall from a shallow banked coordinated turn. You will discuss the signs of an impending stall and note any differences from the stalls you practiced from straight and level flight.
+
+Your instructor will have you repeat the maneuvers demonstrated and then take back controls for you to observe a stall from a shallow banked turn that is _not_ coordinated. You will see how a skidding or slipping turn impact the behavior of the glider when it is stalled.
+
+Your instructor will then have you repeat his or her demonstration before showing you how to stall the glider in what is known as an "accelerated stall" where we have: a high angle of bank, higher load factor, and a more brisk onset of the stall.
+
+### Common errors
+
+- Forgetting to clear the area.
+- Inability to maintain coordinated use of the rudder in turns.
+- Aggressively recovering with too much pitch if a post-stall dive occurs (easy does it!).
+- Using ailerons to level the wings or prevent over-banking near the stall: use the rudders!
+
+### Completion standard
+
+You have successfully completed the lesson when you can stall the glider in coordinated turns of various bank angles and recover with minimal altitude loss. This is great practice for inadvertently stalling the glider while attempting to tightly core a thermal of small diameter. It happens to the best of us.
+
+## Stalls with Airbrakes
+
+### Lesson
+
+Stall the glider with airbrakes open.
+
+### Purpose
+
+The glider's wing does not produce the same lift when airbrakes (or dive brakes) are open as it does when in the clean configuration. You must understand any differences in the handling of the glider across various configurations when you stall the wing.
+
+### Procedure
+
+Your glider will demonstrate straight ahead stalls with airbrakes half open after clearing the area. When the stall occurs, close the airbrakes and recover. You will repeat the demonstration and then observe another demonstration of a stall with airbrakes fully open, both from straight ahead level flight as well as from coordinated turns.
+
+### Common errors
+
+- Failure to clear the area.
+- Forgetting to close the airbrakes during stall recovery!
+
+## Completion standard
+
+You will be good to go once you can remember to lower the nose while simultaneously closing the airbrakes as part of a natural reflex to recover from a stall with airbrakes open.
+
+## Crosswind correction during cruising flight (A.K.A "Crabbing")
+
+### Lesson
+
+Crab for crosswind correction.
+
+### Purpose
+
+When you have wind aloft pushing you off of your intended ground track, you must change your heading to correctly track your desired track or fly towards your target.
+
+### Procedure
+
+Your instructor will have you choose a road that is perpendicular to the prevailing wind aloft or as nearly perpendicular as possible, and have you find a heading that allows you to track along that road. If no roads are available, some prominent ground feature that can be used as a line to track your drifting downwind due to a crosswind may be used.
+
+Estimating crab angle needed (if you are still wondering why we call it crab angle, consider the manner in which a grab moves by translating side to side) is a matter of trial and error. A little more crab. Oops, too much. A little less. Perfect.
+
+### Common errors
+
+- Confusing a crab with a slip. Crabbing flight involves flying the glider in a coordinated fashion. The glider flies straight through the air which happens to be moving in relation to the ground.
+- Failure to change grab angle by making small banking corrections. We do not use rudder to simply point the nose left or right. We must change heading, and we change heading as we usually do: we bank in order to turn.
+
+### Completion standards
+
+You will understand how crabbing applies to flight in cruise, and understand the difference between crabbing and slipping.
+
+## Flying in lift
+
+### Lesson
+
+Fly the glider in lift, hopefully gaining altitude without burning fuel to do so!
+
+### Purpose
+
+Flying gliders really isn't about towing as high as your wallet can stand and then slowly drifting down, down, down back to earth. Gliding is about soaring, and soaring involves finding lift. The first of several forms of lift we will consider is lift arising from uneven heating of the earth's surface, leading to rising air known as "thermals."
+
+### Procedure
+
+After releasing from aerotow, your instructor will have you fly around fishing for lift. Once a thermal is encountered your instructor will take controls and have you follow them while they attempt to center the glider in a turn that keeps the glider in the rising air of a thermal. Your variometer should indicate that you are climbing, and you will discuss the strategies your instructor is employing to stay centered in the thermal. Your instructor may have you take over flying the glider while he or she coaches you on how to adjust your pitch and roll to best center yourself in a thermal.
+
+If you lose the thermal, your instructor can either demonstrate or coach you on searching for another thermal, and by this time you may well be able to enter the thermal with some words of encouragement as you again try to figure out how to stay in the rising column of air. What fun!
+
+A discussion of stalls, speeds to fly in rising air as well as sinking air, and the importance of constantly looking for other traffic (such as other gliders eager to share your thermal) will take place both in the air and during debriefing on the ground.
+
+### Common errors
+
+- Forgetting to clear your turn.
+- Flying to fast or too slow in a thermal.
+- Forgetting to trim the elevator once you are established (possibly for dozens of turns!) in a thermal.
+- Fixating on the variometer. It sure is pretty, but what lies outside the cockpit is far more interesting, especially if you are sharing a thermal with other gliders above, below, or level with you.
+
+### Completion standard
+
+You can enter, climb, and then shift your circle in which you are turning in order to stay in the thermal.
