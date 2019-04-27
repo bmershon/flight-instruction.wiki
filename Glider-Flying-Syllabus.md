@@ -520,3 +520,7 @@ You will learn to fly the plane behind a tow plane, using elevator, ailerons, an
 ### Purpose
 
 You will learn to stay in place behind the tow plane on tow while climbing straight and level, as well as during turns.
+
+### Procedure
+
+Up until this point you have been observing your instructor demonstrate takeoff and aerotow, and you likely have followed on the controls.
