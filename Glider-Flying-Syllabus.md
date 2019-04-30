@@ -515,11 +515,11 @@ You will have completed this lesson when you can successfully run through the ch
 
 ### Lesson
 
-You will learn to fly the plane behind a tow plane, using elevator, ailerons, and rudder to maintain position.
+You will learn to fly the plane behind a towplane, using elevator, ailerons, and rudder to maintain position.
 
 ### Purpose
 
-You will learn to stay in place behind the tow plane on tow while climbing straight and level, as well as during turns.
+You will learn to stay in place behind the towplane on tow while climbing straight and level, as well as during turns.
 
 ### Procedure
 
@@ -558,11 +558,11 @@ Maneuver up and down through the wake, from high tow to low tow behind the towpl
 
 ### Purpose
 
-The tow plane produces a spiraling wake as a byproduct of the propeller turning through the air. In high-tow position we are flying above the wake, and to get to low tow position we must descend through the wake to position ourselves beneath the wake. This sets us up to be able to perform the box-the-wake maneuver in later lessons.
+The towplane produces a spiraling wake as a byproduct of the propeller turning through the air. In high-tow position we are flying above the wake, and to get to low tow position we must descend through the wake to position ourselves beneath the wake. This sets us up to be able to perform the box-the-wake maneuver in later lessons.
 
 ### Procedure
 
-Your instructor will demonstrate the location of the wake by descending through it. You will feel a rumble and buffeting of turbulent, spiraling air hitting the glider and then this sensation will dissipate once you are again out of the wake, but now beneath it, staring up at the tow plane above and ahead of you. Your instructor will then ease the glider back through the wake to the high-tow position.
+Your instructor will demonstrate the location of the wake by descending through it. You will feel a rumble and buffeting of turbulent, spiraling air hitting the glider and then this sensation will dissipate once you are again out of the wake, but now beneath it, staring up at the towplane above and ahead of you. Your instructor will then ease the glider back through the wake to the high-tow position.
 
 You will repeat this by taking the controls and taking the aircraft through the wake a few times before releasing from tow.
 
@@ -578,4 +578,62 @@ You are done when you can smoothly come up and down through the wake, finding th
 ## Boxing the wake
 
 ### Lesson
+
+Learn to box the wake. It's really fun.
+
+### Purpose
+
+Boxing the wake requires control over the glider and an understanding of the aerodynamic forces acting on the glider in addition to the glider's own momentum once it has been set into motion. If you can box the wake well, you can aerotow well.
+
+### Procedure
+
+Your instructor will demonstrate a wake box. Observe the slight bank angle used to move the glider out to the side of the box. Your instructor will use the lift of the wings to keep the glider one the side of the box, offsetting the force of the tow rope pulling the nose of the glider back towards the center of the box. Slight rudder pressure may also be used to offset this force of the rope pulling the glider away from the outside of the box.
+
+The instructor will show how to maneuver around the box, and you will get a chance to repeat the demonstration, possibly receiving words of encouragement or a bit of help on the controls to make your way around the box.
+
+Any difficulties will be ironed out by continued practice, and you should be able to debrief any questions and concerns about the mechanics of the maneuver when back on the ground.
+
+Your instructor will continue to coach you so that you develop a feel for the correct site picture that you should see while boxing the wake.
+
+It does not have to be perfect to be considered a great box the wake maneuver!
+
+### Common errors
+
+- Rushing around the box. Take your time and be smooth.
+- Excessive use of the rudder. Lift from the wing should do most of the work to translate the glider side to side around the box.
+
+## Completion standard
+
+You are done when you can box the wake smoothly while primarily using bank angle, rather than rudder, to keep yourself in the outside corners of the box.
+
+## Takeoff (and aerotow)
+
+### Lesson
+
+Fly the takeoff and then continue aerotow until release.
+
+### Purpose
+
+You will need to learn to take off without crosswind and with the assistance of a wing-runner at the beginning of your takeoff roll so that you can ease into the act of taking flight.
+
+### Procedure
+
+Up until this point you have seen many takeoffs performed by your instructor. Now it is your turn. You will keep the wings level on the roll and use rudder to maintain directional control on the ground. When the glider feels like it is light on its wheels, you can ever-so-sightly increase pitch attitude to peel it off the runway, and then carefully follow the towplane, flying just above the ground until the towplane begins it's initial climb.
+
+The most important thing to consider here is that the towplane requires a higher airspeed to get airborne than your glider does. This means you will have to fly along the ground without "ballooning" above the towplane. If you pull the towplane's tail up, you may nose his propeller into the ground! To avoid a premature climb, you must have a firm and steady hand ready to lower the nose as the glider accelerates, being sure to accelerate rather than climb once you have hopped a foot or two above the ground.
+
+When the towplane begins climbing away from the ground, you simply follow the towplane in the high-tow position and then continue aerotow as you have learned before.
+
+The first turn made by the tow plane may be low and shallow, and this is a critical time to be smooth on your controls and avoid pulling the towplane's tail around while both you and the towplane are in a vulnerable position. Your instructor will be guarding you on the controls, offering words of guidance and possibly a jab or two on the controls to assist you.
+
+### Common errors
+
+- Ballooning on takeoff is common, but it is a habit to be fixed as soon as possible as such behavior poses a great risk to the tow pilot.
+- Stiff and jerky movements on the controls as a result of being stressed or holding too tightly on the stick. Easy does it.
+
+### Completion standard
+
+The lesson is complete when you can fly the glider from takeoff to release altitude. A wing runner will be assisting you in the takeoff.
+
+## Slack rope on aerotow
 
