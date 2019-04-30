@@ -524,3 +524,58 @@ You will learn to stay in place behind the tow plane on tow while climbing strai
 ### Procedure
 
 Up until this point you have been observing your instructor demonstrate takeoff and aerotow, and you likely have followed on the controls.
+
+## Aerotow control using stick and rudder
+
+### Lesson
+
+Fly aerotow using both stick and rudder in coordination.
+
+### Purpose
+
+You began to fly aerotow by focusing on pitch and roll control, perhaps while using rudder to maintain coordination and keep your yaw string centered as you provided aileron inputs. Now you will learn to be both better at correcting for adverse yaw as well as using rudder to move your glider around in tow.
+
+### Procedure.
+
+At 1,000 feet AGL your instructor will have you take control of the glider. You will begin keeping your yaw string centered to the best of your ability with any aileron inputs you are giving. While in straight and level flight, your instructor will demonstrate using rudder to move the glider from side to side behind the tow plane while maintaining wings level attitude.
+
+You will repeat your instructor's actions and move the glider around behind the tow plane in the high-tow position (above the wake) using the rudder.
+
+### Common errors
+
+- Using rudder without maintaining level wings with the stick.
+- Failing to maintain coordinated flight during turns on tow.
+
+### Completion standard
+
+You have completed this lesson when you can fly coordinated behind the tow plane from 1,000 ft AGL until release from tow, confirm release from tow, clear the area, and continue flying. Bonus points if you impress your instructor with smooth control while walking the rudder and moving behind the tow plane with wings level, side to side using only yaw control. This will set us up for control during a maneuver called "boxing the wake."
+
+## The Wake
+
+### Lesson
+
+Maneuver up and down through the wake, from high tow to low tow behind the towplane.
+
+### Purpose
+
+The tow plane produces a spiraling wake as a byproduct of the propeller turning through the air. In high-tow position we are flying above the wake, and to get to low tow position we must descend through the wake to position ourselves beneath the wake. This sets us up to be able to perform the box-the-wake maneuver in later lessons.
+
+### Procedure
+
+Your instructor will demonstrate the location of the wake by descending through it. You will feel a rumble and buffeting of turbulent, spiraling air hitting the glider and then this sensation will dissipate once you are again out of the wake, but now beneath it, staring up at the tow plane above and ahead of you. Your instructor will then ease the glider back through the wake to the high-tow position.
+
+You will repeat this by taking the controls and taking the aircraft through the wake a few times before releasing from tow.
+
+### Common errors
+
+- Stopping your descent before you are in low tow position, leaving your glider still in the wake.
+- Failure to arrest your descent or ascent, or maneuvering too quickly up and down through the wake.
+
+### Completion standard
+
+You are done when you can smoothly come up and down through the wake, finding the proper high and low tow position and staying there until instructed to switch positions.
+
+## Boxing the wake
+
+### Lesson
+
