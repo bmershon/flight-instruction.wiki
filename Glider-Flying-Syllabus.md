@@ -875,3 +875,105 @@ Some approaches will be made paying special attention to the glider's altimeter 
 ### Completion standard
 
 You can fly normal patterns and landings without prompting when you have successfully completed this lesson.
+
+## Intro to the forward slip
+
+### Lesson
+
+Learn to increase your descent rate by purposefully flying in an uncoordinated fashion.
+
+### Purpose
+
+The forward slip pressents side area of the fuselage to the relative wind by using opposite aileron and rudder controls. We call this being "cross-controlled." This allows for increased drag and therefore increased rate of descent for a given airspeed. This can be used to allow for steep approaches over obstacles, such as trees. Some gliders allow for use of slips in conjunction with deployment of airbrakes, but consult your instructor and operating handbook on these details.
+
+### Procedure
+
+Your instructor will demonstrate the forward slip, and then ask you to repeat the maneuver. You will be applying rudder pressure along with opposite aileron to bank in one direction and yaw in the other direction. You must then balance bank angle and yaw to fly straight ahead. In gliders like the Schweizer 2-33, this is accomplished by using full rudder and whatever aileron is necessary to maintain a straight ground track.
+
+Slips to the left and right will be performed (where left refers to a low left wing, and right refers to a right wing that is held low).
+
+### Common errors
+
+- Do not forget to maintain a constant pitch attitude. We do not want to dive, nor pull the nose up.
+- Unbalanced controls such that the aircraft is banked more than the rudder can compensate for to avoid turning, or vice versa.
+
+### Completion standard
+
+You have completed the lesson when you can forward slip at altitude to the left or right, with and without airbrakes.
+
+## Forward slip in the pattern
+
+### Lesson
+
+Practice using a forward slip in the pattern
+
+### Purpose
+
+We practiced forward slips at altitude and now we will use them in the environment in which they are most useful: shedding energy in the landing pattern.
+
+### Procedure
+
+Your instructor will have you use a forward slip on base leg and final approach to steepen the path of the glider while temporarily disallowing you from using the airbrakes. You will be given airbrakes on short approach to complete a normal landing. This prepares you for a situation in which you do not have airbrakes, or are too high in the pattern and need to steepen your descent without gaining excess airspeed which must be lost before touchdown.
+
+### Common errors
+
+- Failure to maintain centerline during final approach.
+- Indecision regarding which wing should be lowered. Lower the upwind wing.
+- Waiting until you are too close to the window to remove the forward slip. It is important that you avoid touching down with side load on the main wheel.
+
+### Completion standard
+
+You are done when you can use the forward slip to land without airbrakes, returning to coordinated flight just before touchdown without instructor intervention.
+
+## Intro to the sideslip
+
+### Lesson
+
+Learn to use the side during final approach to landing under crosswind conditions.
+
+### Purpose
+
+When there is a crosswind present, you can perform a maneuver similar to the forward slip to maintain a desired ground track without being blown downwind.
+
+The upwind wing is maintained low and opposite rudder is used to prevent the glider from turning. This correction can be maintained all the way until touchdown as a means for preventing side-loading of the main wheel.
+
+By now, you should be able to execute this maneuver with your instructor simply following you closely on the controls. Remember, you are simply performing a forward slip that, due to the presence of a crosswind component, happens to result in the glider flying a straight ground track all the way to touchdown without the risk posed by touching down while crabbed into the wind. The longitudinal axis of the glider is aligned with the centerline of the runway with a sideslip; in a crab, this is not the case.
+
+### Common errors
+
+- Applying more bank than the rudder can counteract.
+- Allowing the nose to rise, resulting in decreased airspeed.
+
+### Completion standard
+
+You have completed the lesson when you can apply sideslip to counteract any differences between heading and track in a crosswind while landing the glider.
+
+## Crosswind patterns
+
+### Lesson
+
+Learn to maintain proper patterns despite stronger wind components by crabbing.
+
+### Purpose
+
+When winds are higher, the effects of any failure to compensate in the landing pattern become more obvious. We can observe any apparent drift while on downwind or base and change our crab angle to assure a rectangular landing pattern can be flown.
+
+### Procedure
+
+To put it simply, there is a lot going on when we begin entering the traffic pattern, especially when you are a student pilot. But if we can make note, for example, during our midfield to downwind portions of the pattern which way the wind is causing us to drift, we can set ourselves up to avoid being blown out of alignment from our normal patterns that we fly around a runway.
+
+If you are flying on downwind and perceive that you are translating to the right, you can crab to the left to track straight over the ground. This would avoid us slowly drifting farther from the runway as we are blown downwind.
+
+If the wind happens to be aligned with the runway, you might notice that as you turn base you are being blown away from the airport. You can crab into the wind to square that base leg with the runway.
+
+Your instructor will advise on what to do when you suspect a significant headwind upon landing when you are downwind. You may consider cutting the corner off your base leg in order to avoid suddenly finding yourself coming up short on final approach!
+
+### Common errors
+
+- Failure to plan for the effect of wind before entering the pattern.
+- Forgetting to crab on the downwind leg, or drifting too far from the runway.
+- Using sideslip on the final approach, but lowering the downwind leg instead of the upwind leg.
+
+### Completion standard
+
+You have completed the lesson when you can plan for the effects of any crosswind and make corrections to your normal pattern techniques as necessary to maintain the same landing site picture. You use crabbing and sideslip without prompting from your instructor as necessary to assure a safe and controlled pattern and landing.
