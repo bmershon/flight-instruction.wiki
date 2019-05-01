@@ -1,6 +1,8 @@
-_This syllabus suggests the general path you and your instructor (maybe me!) will take in order for you to learn how to fly gliders. The assumption is that you are not a pilot, but you that you do wish to become one._
+_This syllabus outlines the general path you and your instructor (maybe me!) will take in order for you to learn how to fly gliders. The assumption is that you are not a pilot, but you that you do wish to become one._
 
 _If you are reading this as a student pilot, private pilot, commercial pilot, or ATP with a dozen type ratings and a little bit of stick time in the Space Shuttle... and you have not managed to obtain your glider rating yet... you have come to the right place. Let's go glide. Depending on your previous experience, the syllabus that follows can be expedited as well as allowed to progress a leisurely pace to suit your time, comfort, and wallet._
+
+The [Practical Test Standards](https://www.faa.gov/training_testing/testing/test_standards/media/FAA-S-8081-22.pdf) provides the specific FAA guidelines that this syllabus closely follows. Tolerances for maneuvers (e.g. heading +/- 10 degrees, or airspeed +/- 5 knots) are described in the PTS for each area of flying outlined below. It just so happens that similar material is covered in the Practical Test Standards for a private pilot as well as a commercial glider pilot. The primary difference is the level of proficiency that the FAA expects of candidates for these respective ratings. Referring to the PTS and searching for whatever topic described in this syllabus will lead you quickly to the relevant tolerances and level of proficiency that will be required of you during your checkride.
 
 ## Download or buy these books
 
