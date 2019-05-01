@@ -977,3 +977,54 @@ Your instructor will advise on what to do when you suspect a significant headwin
 ### Completion standard
 
 You have completed the lesson when you can plan for the effects of any crosswind and make corrections to your normal pattern techniques as necessary to maintain the same landing site picture. You use crabbing and sideslip without prompting from your instructor as necessary to assure a safe and controlled pattern and landing.
+
+## Spot landing
+
+### Lesson
+
+Land within a specific distance of a target, learning to touch down no earlier than a particular mark on the ground and no later than 200 feet beyond that mark.
+
+### Purpose
+
+There may come a time when you need to put a glider into a small area. This requires intuition for energy management that can be developed with practice.
+
+### Procedure
+
+Your instructor will point to markings on the runway, often a white painted line that runs across the runway from one side to another, as well as another marking that should be 200 feet further along the landing roll-out from this mark. Call the first mark "A" and the second mark located farther from the approach end of the runway "B".
+
+Your instructor will have you attempt to land prior to B without touching down prior to A. Bonus points if you can comfortably stop the glider between A and B without touching down prior to A.
+
+### Common errors
+
+- Undershooting or overshooting the mark.
+- Abuse of the wheel brakes or forcing the glider onto the runway before it is ready to touch down.
+
+### Completion standard
+
+You can hit the mark consistently without committing violence towards your glider to do so! Energy management takes practice. Remember that kinetic energy follows a squared function, so being 10% too fast will lead to 21% more kinetic energy that must be stopped. The obvious solution is precise glidepath and airspeed control to land with minimum energy just beyond point A on the runway.
+
+## Landing over an obstacle
+
+### Lesson
+
+Employ the use of airbrakes and divebrakes to practice steep approaches necessary for clearing obstacles off the approach end of the runway.
+
+## Purpose
+
+If there are obstacles at the approach end of the runway, you may need to "slam dunk" your glider by following a steep approach that attempts to avoid building up airspeed which will need to be shed prior to touch down.
+
+### Procedure
+
+You now have all the tools necessary to perform this task. You have airbrakes/divebrakes and the ability to forward slip. Your instructor will lead to be intentionally high on final approach and therefore present a situation in which you must descend a steep angle using a combination of airbrakes and forward slip technique.
+
+There is a temptation when slipping a glider to point the nose towardthe ground, which leads to an increase in airspeed. It turns out that it is better to hold your nose up and slip at a slower airspeed in order to follow a steeper descent toward the runway. This will also avoid the situation in which you enter ground effect with excessive airspeed, leading you to float along the runway longer than necessary.
+
+### Common errors
+
+- Excessive speed during the slip.
+- Fairing abruptly in order to arrest an apparently high rate of descent.
+- Forgetting to use airbrakes before applying the slip. Try the airbrakes first. In some gliders, there is hardly a need to slip the glider if the airbrakes are working normally.
+
+### Completion standard
+
+The lesson is complete when you can demonstrate consistent control of a steep approach over simulated obstacles without your instructor needing to take over the controls.
