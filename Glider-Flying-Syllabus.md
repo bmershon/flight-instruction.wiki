@@ -782,3 +782,7 @@ Your instructor will release the glider from the tow rope at somewhere just abov
 - Flying the final approach high and overshooting the runway due to a tailwind and failure to use airbrakes.
 - Using airbrakes when you do not need to steepen your approach.
 - Forgetting to call out 300 feet. There is a decent chance that when you call out 300 feet... your instructor will release the rope on you. With this in mind, the rope release should not be too much of a surprise.
+
+### Completion standard
+
+You are done when you can assess weather and other environmental factors for your rope break scenarios discussed with your instructor, as well as return the glider to a safe downwind landing without assistance.
