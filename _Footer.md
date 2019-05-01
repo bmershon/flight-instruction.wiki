@@ -1,1 +1,1 @@
-[→ Brooks Mershon](https://brooksmershon.com)
+[→ Brooks Mershon](https://github.com/bmershon/me/blob/master/README.md)
