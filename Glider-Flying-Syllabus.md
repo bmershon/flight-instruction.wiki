@@ -637,3 +637,148 @@ The lesson is complete when you can fly the glider from takeoff to release altit
 
 ## Slack rope on aerotow
 
+### Lesson
+
+Learn to take up slack on aerotow safely, and without putting excess strain on the tow rope during recovery.
+
+### Purpose
+
+Your instructor will put slack in the rope by climbing the glider above the tow plane and then diving. After demonstrating how to remove slack by yawing the glider away from the slack, the instructor may repeat this demonstration in a few different ways, with varying amounts of slack. You will then repeat the demonstration by taking over controls after the slack has been introduced by the instructor's maneuvering.
+
+You will then learn how to recover from slack by waiting for the slack to come in and at just the right moment, diving "into" the slack to reduce what would otherwise be a sudden shock as the slack snaps to a taught line. Again, your instructor will demonstrate and then you will repeat by taking controls after the slack has been introduced by the instructor.
+
+If large slack should ever appear, or if the tow plane is no longer in site, it is usually advisable to release the rope in order to avoid a situation in which the rope raps around part of your glider's structure. The consequences of such a situation developing with slack in the rope can be catastrophic.
+
+The Schweizer 2-33, for example, happens to be a relatively higher drag glider than other sleeker ships, such as the ASK 21, or the DG 505 (with over 45:1 glide ratio!). You can get away with some slack recovery techniques in a draggy glider which would otherwise be less effective when you are flying a more slippery two-place or single-place fiberglass ship. These differences will be discussed with your instructor and hopefully demonstrated to you one day when you find yourself undergoing instruction in a higher performance glider than the one you are currently flying as a student pilot.
+
+Even the Schweizer 2-32 (a ride plane at Mile High Gliding) is relatively draggy compared to modern fiberglass ships.
+
+### Common errors
+
+- Forgetting to yaw the glider away from the slack is common mistake. We want to assure ourselves that the slack will not entangle the glider, and by yawing away we both achieve safe distance and lesson the sudden impulse the rope receives when the slack disappears.
+- Forgetting to neutralize the rudder before the rope goes taught.
+
+### Completion standard
+
+When you can safely recover from the various slack line scenarios your instructor creates for you without breaking the rope or endangering the glider, you are done.
+
+## Crosswind takeoffs
+
+### Lesson
+
+Learn to counteract crosswind during takeoff.
+
+### Purpose
+
+Special positioning of the glider as well as initial control inputs must be made when we takeoff while the wind is blowing at an angle off of the nose of the glider. You must learn to anticipate the controls needed and develop a feel for quick reactions needed to counteract various wind conditions during takeoff.
+
+### Procedure
+
+Perhaps counterproductive, you want to start the takeoff roll with downwind rudder. This will be discussed by your instructor. Essentially, you need to create lift on the downwind side of the rudder to offset the force on the rudder created by the wind slamming into it, which if left without control inputs would tend to weather-vane your glider into the direction from which the wind is blowing.
+
+You also want to use ailerons to keep the upwind wing from being lifted up. You keep the upwind wing low during the takeoff roll.
+
+When sufficient airflow is moving over your control surfaces, whatever extreme inputs you are holding will be relaxed. This is a gradual process, because naturally your airspeed gradually builds from zero (ignoring wind) to speeds sufficient to generate lift that can allow for liftoff.
+
+When the glider leaves the ground, you no longer have the friction of the tire on the runway to stop the glider from drifting downwind. You will crab the glider as you did while in cruising flight to remain centered behind the towplane and track straight along the runway. When you have cleared the end of the runway you can then allow the glider to fly coordinated behind the tow plane. Your instructor will discuss these with diagrams before and after your flight to ensure you can visualize the various inputs and dynamics involved with a crosswind takeoff.
+
+### Common errors
+
+- Failure to make a note of the crosswind direction before takeoff. This is part of your pre-flight checklists, and you should verbalize what you see and your plan of action to your instructor.
+- Failure to apply downwind rudder at the beginning of the takeoff roll.
+- Lifting off too soon, which can lead to settling back onto the runway with a side load imposed on the landing gear.
+- Forgetting to keep the upwind wing low.
+
+### Completion standard
+
+This lesson is complete when you can takeoff in crosswind conditions without assistant from your instructor. Naturally, there will be personal limits as well as limits imposed by your instructor on crosswind conditions for which you are prepared to fly the glider safely. This becomes especially important when you are a solo student, but have not yet acquired experience in higher crosswind conditions for which you may not be adequately prepared to handle.
+
+Baby steps when it comes to windy days!
+
+## Takeoff without a wingrunner
+
+### Lesson
+
+Takeoff without a wing runner.
+
+### Procedure
+
+It is perfectly reasonable, especially in normal to moderately crosswind conditions, to hook up your glider, hop in, and takeoff without someone running your wing.
+
+### Procedure
+
+Your instructor will diagram and discuss before your flight the positioning of a glider and controls for an unassisted takeoff. In general, you position the glider such that it would initially roll away from any obstacles (such as a fence). Your upwind wing should be down. As you accelerate you should use full rudder toward the high wing to counteract the drag of the wingtip (possibly with a little roller wheel) on the ground. Using ailerons you will pick up the low wing as soon as possible. This usually requires full aileron and as airspeed increases, you will find yourself removing the aileron and going to neutral in roll control.
+
+Crossing takeoffs while unassisted should always have the low wing down, and once your wings are level, you should continue to keep the upwind wing slightly low.
+
+### Common errors
+
+- Do not hold full rudder too long.
+- Do not hold full aileron for too long.
+- Know that the reason for using extreme control inputs initially is to achieve an effect as soon as possible while airspeed is low. As soon as sufficient airspeed is reached control authority increases and we can use less inputs to achieve a steering effect.
+
+### Completion standard
+
+You are done when you can takeoff unassisted, even in a slight crosswind, without scaring your instructor.
+
+## Introduction to rope breaks during aerotow
+
+### Lesson
+
+Learn to handle a handful of scenarios that can arise when you have a rope malfunction during aerotow.
+
+### Purpose
+
+Sometimes things go wrong, and a bit of understanding and practice can go a long way towards bringing about better outcomes in an emergency scenario.
+
+### Procedure
+
+Premature release from the tow plane can be a problem of varying severity, depending on what stage of flight you are in when the rope breaks.
+
+If you are just beginning to roll and there is plenty of room for you to stop on the runway ahead of you, the solution is simple: steer to the right of the tow plane and attempt to brake as soon as possible. If you have a free hand, pull on the rope release to be sure there isn't something about to tangle around your glider.
+
+If you are very low to the ground and your glider will most certainly not be stopping on the runway in front of you, be prepared to make shallow turns or minor deviations left or right and land somewhere in front of you. Hopefully this means landing on a flat field off the threshold of your runway.
+
+If you are sufficiently high (say, 300 feet AGL in a Schweizer 2-33) you should consider turning at a 45 degree bank angle in the direction of any crosswind in order to make a 180 degree course reversal without being blown down stream by any crosswind. Be sure to pitch down and avoid stalling and spinning your glider. Airspeed is key during this quick reaction maneuver encountered at 300 feet AGL and above.
+
+If you are not high enough to complete a 180 degree turn, you should have already discussed and have visualized fields that are available off the end of your runway that you can make it to without having to complete a low 180 degree turn. It is often referred to as the "impossible turn" for a good reason. It is better to maintain controlled flight, avoid a stall, and land in a field with minor or even significant damage to the glider than to attempt a perfect landing only to stall the glider in a low 180 degree course reversal.
+
+Know that any landing that returns during a rope break to the runway you left will likely be a downwind landing. This means higher groundspeed at touchdown.
+
+Also consider that if you are climbing out at a shallow angle for whatever reason (less powerful tow plane, high density altitude, or sinking air on departure), a rope break at your normal minimum turn back altitude my actually leave you in a position where you would not quite make it back to the field. You will have translated farther away from your runway for a given amount of altitude gain than you may have been used to while climbing out at steeper climb gradients. This is something to consider and discuss with your instructor.
+
+Your instructor will likely choose an appropriate time during later lessons to demonstrate a rope break and eventually create a simulated rope break when you are not expecting it to judge your reaction and allow you to feel the emotions of unexpectedly losing the tow rope. Your instructor will not purposefully release the rope at an altitude at which you would be unlikely to be able to return to the field. The point of a simulated rope break is not to simulate an insurance claim, but rather to simulate a situation that will likely trigger both an emotional response and the need to immediately react with confident control inputs.
+
+### Common errors
+
+- Failure to call out minimum turn back altitudes. Your instructor should have you develop this habit by calling out "300 feet" when you are at 300 feet AGL on every flight, for example, so that you learn to perceive this checkpoint and can mentally switch your emergency response plan to make any emergency reaction quicker should the unexpected occur.
+- Failure to turn immediately in a simulated rope break at a 45 degree angle of bank. Too shallow of a bank angle and you waste too much time and altitude completing the turn. Too steep and you risk and accelerated stall.
+
+### Completion standard
+
+- This lesson is complete when you have a plan for any emergency situation that can occur during takeoff. Your instructor will be satisfied when you can describe your planned reaction to situations he or she proposes, as well as when you can can demonstrate an unassisted return to your runway during an unexpected simulated rope break.
+
+## Low release and downwind landing
+
+### Lesson
+
+Simulated rope break, releasing from roughly 300 feet AGL, with downwind landing following a 180 degree turn.
+
+### Purpose
+
+If the rope breaks, you must be prepared to quickly achieve an optimum bank angle and return the the field without stalling the glider, or simply make small course corrections to "land out" while maintaining controlled flight until you are on the ground.
+
+### Procedure
+
+Your instructor will not create an situation on purpose that would force you to land out in a field away from your runway that you departed. However, your instructor will demonstrate and have you perform a maneuver at an appropriately low altitude that simulates the need to quickly turn the glider back to the field and land downwind.
+
+Your instructor will release the glider from the tow rope at somewhere just above 300 feet AGL on a fair weather day, with sufficiently low traffic to avoid imposing undue danger for any other gliders on the field. After a briefing on the ground, you should know what you must do: bank 45 degrees into the wind and come back to the field. Easy peasy. The sensation of seeing trees or fields this low to the ground will be different. That's okay, just bring the glider around towards the runway and land like you usually do. Don't forget to run through your checklist and use those airbrakes carefully. Until you know you have the field made, leave them closed!
+
+### Common errors
+
+- Forgetting to lower the nose when you lose the tow rope in order to maintain airspeed and avoid a stall.
+- Failure to achieve a 45 degree angle of bank. Too shallow or too steep is not ideal.
+- After completing the 180 degree turn, you may be tempted to pull back on the stick due to your higher ground speed and perception of being too low. Do not confuse ground speed with airspeed, and do not allow yourself to get too slow!
+- Flying the final approach high and overshooting the runway due to a tailwind and failure to use airbrakes.
+- Using airbrakes when you do not need to steepen your approach.
+- Forgetting to call out 300 feet. There is a decent chance that when you call out 300 feet... your instructor will release the rope on you. With this in mind, the rope release should not be too much of a surprise.
