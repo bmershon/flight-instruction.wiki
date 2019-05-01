@@ -788,3 +788,90 @@ Your instructor will release the glider from the tow rope at somewhere just abov
 ### Completion standard
 
 You are done when you can assess weather and other environmental factors for your rope break scenarios discussed with your instructor, as well as return the glider to a safe downwind landing without assistance.
+
+## The Landing Checklist
+
+### Lesson
+
+The landing checklist: FUSTALL
+
+### Purpose
+
+The best way to prepare for landing is to run through a memorized checklist.
+
+### Procedure
+
+You will learn to use:
+
+- F for flaps set for landing.
+- U for Undercarriage down and locked.
+- S for speed set for the approach (taking into account wind, gusty conditions, and wind shear potential).
+- T for trim set.
+- A for airbrakes checked for proper actuation. If only one comes up... we won't have airbrakes for this landing.
+- L for looking out for other traffic.
+- L for Land the glider. If anything, this is a mental preparation for the fact that no matter what, you will be landing.
+
+Some checklists use WUSTALL, with F replaced with W for wind. Considering the fundamental nature of considering the wind in relation to runway, the hope is that you would never neglect to find out what the wind is doing on the ground. We assume you will not forget to consider where the runway is, and right up there with that task is knowing which way to land on it!
+
+Your instructor will expect you to perform this checklist on all landings going forward.
+
+### Common errors
+
+- Failure to memorize the checklist, instead relying on printed checklists that may already be in the glider.
+- Taking too long to run through the checklist.
+- Failure to employ the checklist until reminded by the instructor.
+- Forgetting to lock the landing gear after lowering it (if applicable to your glider).
+- Failure to actually look out at the wing to verify correct actuation of flaps and airbrakes/divebrakes during the check.
+
+### Completion standard
+
+You have committed FUSTALL to memory and use it without prompting from your instructor.
+
+### Intro to the landing pattern
+
+### Lesson
+
+Introduction to the pattern flown while approaching the runway, and the timing of checklists and other references to visual cues that must be made by the pilot.
+
+### Procedure
+
+Your instructor will discuss and demonstrate the landing procedure at your particular airport. You may have observed this many times by now, but this time your instructor will verbalize everything that is going on. By now, you should be comfortable with the mechanics of flying the glider and turning in a coordinated manner, so now it is all about positioning your glider confidently and purposefully at set altitudes and distances from the runway based on visual cues that your instructor will describe in the air and on the ground.
+
+You will repeat the instructor's pattern, ideally on a nice calm day with little wind to worry about. The instructor will likely take over controls when you are on short final and aligned with the runway.
+
+Any issues will be debriefed on the ground and then hopefully resolved the next time you have the opportunity to fly the pattern.
+
+### Completion standard
+
+You have completed the lesson when you can describe the pattern(s) used at your airport, as well as fly the pattern with minimal intervention or coaching from your instructor before he or she takes over controls on short final.
+
+## Pattern and landing
+
+### Lesson
+
+Fly the normal pattern at your airport, and begin working toward taking over responsibility for landings.
+
+### Purpose
+
+Gradually transfer the responsibility of landing the glider from your instructor to you so that you can ease into the final, roundout, flair, and touchdown phase of flight.
+
+### Procedure
+
+You have flown many traffic patterns and presumably just as many landings by this point with your instructor. Now that you have been performing the landing checklist and flying most of the pattern, your instructor will follow you closely on the controls while you begin practicing flying the glider all the way to the touchdown.
+
+Your instructor will reiterate positive exchange of controls, as well as describe how to handle assistance on the controls while you are still intended to continue flying. For example, if you are failing to pull back sufficiently on the stick to arrest your descent as you approach the "flair," your instructor may help you by pulling back on the stick. You are not expected to simply let go of the controls, but rather allow for this assistance and adjust your perception of what is necessary in order to control the glider.
+
+Some approaches will be made paying special attention to the glider's altimeter and airspeed, while other approaches will be made with encouragement by your instructor to ignore these instruments and concentrate on your visual perception of altitude and airspeed. Your visual perception of airspeed is of course supplemented by the stick forces you feel, the sound of the airflow around your glider, and the sink rate that may be apparent to you in gusty conditions. These skills take time to develop, but by now you are in a position to draw on your experiences of flying above the pattern in straight and level flight at various speeds in order to inform your ability to control the glider close to the ground.
+
+### Common errors
+
+- Failure to use FUSTALL.
+- Fixation on instruments.
+- Placing excess stress on this phase of flight. Being tense on the controls, out of fear of making a mistake.
+- Excessive reliance on instruments rather than perception of the runway in relation to the glider.
+- Gradually adding back pressure on the stick during base leg, leading to a slow airspeed on final approach. This is a dangerous tendency that appears to come from anxiety about the act of approaching the ground.
+- Taking your left hand off the airbrake once the airbrakes have been unlocked and checked.
+
+### Completion standard
+
+You can fly normal patterns and landings without prompting when you have successfully completed this lesson.
