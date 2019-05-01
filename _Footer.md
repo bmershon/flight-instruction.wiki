@@ -1,1 +1,1 @@
-[→ Return to Home](https://github.com/bmershon/flight-instruction/wiki)
+[→ Brooks Mershon](www.brooksmershon.com)
