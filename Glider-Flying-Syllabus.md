@@ -1028,3 +1028,7 @@ There is a temptation when slipping a glider to point the nose towardthe ground,
 ### Completion standard
 
 The lesson is complete when you can demonstrate consistent control of a steep approach over simulated obstacles without your instructor needing to take over the controls.
+
+## Incipient Spin Entry and Recovery
+
+### Lesson
