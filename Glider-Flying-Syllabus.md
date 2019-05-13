@@ -16,6 +16,10 @@ The [Practical Test Standards](https://www.faa.gov/training_testing/testing/test
 - [Bob Wander's _Learning to Fly Gliders_](http://www.bobwander.com/Aboutbob.html)
 - [Bob Wander's _Glider Polars and Speeds to Fly_](https://www.cumulus-soaring.com/books/Wander/GliderPolars.htm)
 
+## Endorsements
+
+- [Advisory Circular 61-65 (used by your instructor for copying endorsements verbatim... correctly!)](https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_61-65H.pdf)
+
 ## 1: The basics of glider flight
 
 ### Lesson
