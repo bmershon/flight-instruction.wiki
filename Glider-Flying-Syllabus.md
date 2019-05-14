@@ -1039,3 +1039,25 @@ The lesson is complete when you can demonstrate consistent control of a steep ap
 ## Incipient Spin Entry and Recovery
 
 ### Lesson
+
+Recognize spin entry and learn proper recovery techniques
+
+### Purpose
+
+An inadvertent spin at a low altitude can result in significant altitude which may be unrecoverable. Learning to recognize an incipient spin will help you recognize and recover from the dangers of inadvertent spins.
+
+### Procedure
+
+After your clearing turns, your instructor will verbally review that you are in airspace appropriate for conducting spin demonstrations, that you are both strapped in appropriately and wearing parachutes correctly for the intended maneuvers you are about to perform, as well as brief you on what to expect. Your instructor will demonstrate an incipient spin by beginning a skidding turn while slowly decreasing the airspeed or increasing the load factor of the glider until the glider begins to rotate nose-down with a high sink rate. Recovery is made by referencing your glider flight manual, and usually consists of full opposite rudder and easing the stick forward to reduce the angle of attack. Gradually pulling out of any dive that occurs will ensure that the glider is not over-stressed. It is, however, important to pull out of any dive with sufficient stick force to avoid over-speeding the glider.
+
+Your instructor will demonstrate incipient spins to the left and right and if altitude allows, you can repeat the demonstration yourself while your instructor guards you on the controls.
+
+### Common errors
+
+- Leveling wings with ailerons rather than rudder.
+- Failure to study your glider's manual for the recommended spin-recovery techniques. Some gliders behave differently. For example, there are some designs which require a quick thrust of down elevator to break the spin and reduce angle of attack.
+- Failure to ensure weight and balance is within limits for this maneuver; aft-CG conditions can risk a flat spin developing which may not be recoverable in some instances. Be sure to fly within CG range!
+
+### Completion standard
+
+You have successfully completed the lesson when you can describe the difference between a stall and a spin as well as recover from an incipient spin without hazard to your glider.
