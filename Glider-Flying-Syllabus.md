@@ -1061,3 +1061,50 @@ Your instructor will demonstrate incipient spins to the left and right and if al
 ### Completion standard
 
 You have successfully completed the lesson when you can describe the difference between a stall and a spin as well as recover from an incipient spin without hazard to your glider.
+
+## Ridge Soaring
+
+### Lesson
+
+Discuss ridge soaring techniques with your instructor
+
+### Purpose
+
+When flying in close proximity to terrain in order to take advantage of orographic lift, care must be taken to avoid getting _too_ close to the terrain.
+
+### Procedure
+
+Your instructor will teach you with the use of diagrams where lift is found on ridges and describe techniques for turning your glider around in order to avoid putting yourself in dangerous situations. The case of de-conflicting yourself with other glider traffic will be discussed.
+
+Model gliders will be used to illustrate the direction of turns to be made near a ridge as well as the position a glider should fly next to a ridge. Video references can be used (YouTube!) to better illustrate the point of view seen by glider pilots making use of ridge lift.
+
+### Completion standard
+
+You can describe the techniques used to safely soar using ridge lift and demonstrate with models how you would de-conflict yourself when encountering other gliders (for example, when passing another slower glider near a ridge).
+
+## Wave soaring
+
+### Lesson
+
+Discuss and practice techniques for wave soaring, including the use of oxygen systems for high-altitude soaring.
+
+### Purpose
+
+Wave soaring requires special considerations for the need to observe true airspeed limits and oxygen requirements due to the opportunity for glider pilots to fly at higher altitudes than are traditionally observed in thermal conditions.
+
+Flying in the wave also requires a mental model of the structure of a standing wave created by strong winds and large obstructions (mountains) in order for the glider pilot to successfully navigate the lift in wave while avoiding the sinking parts of this phenomenon.
+
+### Procedure
+
+Your instructor will diagram for you (on a whiteboard or piece of paper) the general model of a mountain wave. Rotor clouds, lenticular clouds, turbulence, sinking air, rising air, headwinds, and other aspects of mountain wave will be discussed. Video resources may be used to supplement this discussion.
+
+If conditions favorable to wave soaring exist where you are training, you will fly with your instructor in the wave after briefing the use of oxygen systems in your particular glider. 
+
+### Common errors
+
+- Lack of familiarity with the oxygen system to be used. Read the manual and talk with someone knowledgeable about your oxygen system.
+- Failure to understand the mechanism which gives rise to mountain wave. Consult the [Glider Flying Handbook](https://www.faa.gov/regulations_policies/handbooks_manuals/aircraft/glider_handbook/media/faa-h-8083-13a.pdf).
+
+### Completion standard
+
+You can successfully and safely soar in the wave with your instructor or describe techniques used for wave soaring, proper use of oxygen systems, and the mechanisms which give rise to wave conditions with your instructor if you cannot actually fly in mountain wave where you train.
