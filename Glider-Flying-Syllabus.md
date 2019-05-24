@@ -26,7 +26,7 @@ The [Practical Test Standards](https://www.faa.gov/training_testing/testing/test
 
 - [AIRSPACE [PDF]](https://user-images.githubusercontent.com/3190945/29300764-c5ed547c-8134-11e7-93b5-d3c9bc5b2c95.jpg)
 - [VFR Flight Plan form](https://user-images.githubusercontent.com/3190945/58294240-392f4680-7d86-11e9-8a39-49e434eeea30.jpg)
-- [Weather](https://aviationweather.gov/). For example, [the forecast for KBDU](https://forecast.weather.gov/MapClick.php?lat=40.0394&lon=-105.2258).
+- [Weather](https://aviationweather.gov/). For example, the [forecast for KBDU](https://forecast.weather.gov/MapClick.php?lat=40.0394&lon=-105.2258).
 
 ## 1: The basics of glider flight
 
