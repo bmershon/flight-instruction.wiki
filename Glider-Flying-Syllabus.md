@@ -22,6 +22,11 @@ The [Practical Test Standards](https://www.faa.gov/training_testing/testing/test
 - [Advisory Circular 61-65 (used by your instructor for copying endorsements verbatim... correctly!)](https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_61-65H.pdf)
 - [Soaring Safety Foundation reference on endorsements for gliders](https://www.soaringsafety.org/briefings/endorsements.html)
 
+## Handy Links
+
+- [AIRSPACE [PDF]](https://user-images.githubusercontent.com/3190945/29300764-c5ed547c-8134-11e7-93b5-d3c9bc5b2c95.jpg)
+- [VFR Flight Plan form]()
+
 ## 1: The basics of glider flight
 
 ### Lesson
