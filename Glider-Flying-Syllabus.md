@@ -25,7 +25,7 @@ The [Practical Test Standards](https://www.faa.gov/training_testing/testing/test
 ## Handy Links
 
 - [AIRSPACE [PDF]](https://user-images.githubusercontent.com/3190945/29300764-c5ed547c-8134-11e7-93b5-d3c9bc5b2c95.jpg)
-- [VFR Flight Plan form]()
+- [VFR Flight Plan form](https://user-images.githubusercontent.com/3190945/58294240-392f4680-7d86-11e9-8a39-49e434eeea30.jpg)
 
 ## 1: The basics of glider flight
 
