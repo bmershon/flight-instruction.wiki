@@ -1,3 +1,5 @@
+
+
 I am fortunate to be able to touch a lot of different types of small General Aviation aircraft and fly nearly every day.
 
 I am available for ferrying general aviation aircraft and particularly enjoy and feel at home in light tailwheel aircraft like the Van's Aircraft family, Super Cubs, and most recently biplanes such as the Steen Skybolt.
