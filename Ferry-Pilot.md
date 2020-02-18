@@ -1,8 +1,15 @@
-I am fortunate to be able to commit aviation almost every day. Usually in many different makes and models of fun general aviation aircraft, including high performance experimental aircraft... especially taildraggers.
+I am fortunate to be able to _commit aviation_almost every day that weather allows... usually in many different makes and models of fun general aviation aircraft. I routinely enjoy the opportunity to fly high performance experimental aircraft... especially taildraggers. I currently own a 1976 Steen Skybolt with a Lycoming 540 on the front. Previously, I flew about 290 hours over 13 months in my RV-6, including taking it to the Reno Air Races twice and camping at Oshkosh 2019 with my lovely co-pilot. I am also a partner in the world's cutest little IFR-capable Cessna 150.
 
-I am available for ferrying light piston single-engine aircraft and particularly delighted and comfortable in demanding experimental aircraft. Especially experimental tailwheel aircraft.
+I am available for ferrying light piston single-engine aircraft and particularly delighted and comfortable flying demanding experimental aircraft of the tailwheel variety.
 
-Here are some photos of the main toys I regularly fly, including a previously owned RV-6 (290 hours), a currently owned Skybotl (25+ hours), a Super Cub with 180hp
+Here are some photos of the main toys I regularly fly, including a previously owned RV-6 (290 hours), a currently owned Skybolt (100+ landings), a Super Cub with 180hp, a 260hp Piper Pawnee (20+ hours), a Schweizer 2-32 (250+ hours), and my little Cessna 150.
+
+![RV-6](https://github.com/bmershon/flight-instruction/raw/master/images/44147206140_c562599f63_c.jpg)
+![Steen Skybolt](https://github.com/bmershon/flight-instruction/raw/master/images/49524180537_9254afc2d8_c.jpg)
+![Super Cub](https://github.com/bmershon/flight-instruction/raw/master/images/48234554522_e62bb967e5_c.jpg)
+![Pawnee 260hp](https://github.com/bmershon/flight-instruction/raw/master/images/26614419878_b287ae547d_c.jpg)
+![Schweizer 2-32](https://github.com/bmershon/flight-instruction/raw/master/images/48226787047_010399aec9_c.jpg)
+![Cessna 150](https://github.com/bmershon/flight-instruction/raw/master/images/IMG_20200215_170619.jpg)
 
 Here's some of my stats:
 
