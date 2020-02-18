@@ -1,8 +1,10 @@
-I am fortunate to be able to _commit aviation_ almost every day that weather allows... usually in many different makes and models of fun general aviation aircraft. I routinely enjoy the opportunity to fly high performance experimental aircraft... especially taildraggers. I currently own a 1976 Steen Skybolt with a Lycoming 540 on the front. Previously, I flew about 290 hours over 13 months in my RV-6, including taking it to the Reno Air Races twice and camping at Oshkosh 2019 with my lovely co-pilot. I am also a partner in the world's cutest little IFR-capable Cessna 150.
-
-I am available for ferrying light piston single-engine aircraft and particularly delighted and comfortable flying demanding experimental aircraft of the tailwheel variety.
-
 Here are some photos of the main toys I regularly fly, including a previously owned RV-6 (290 hours), a currently owned Skybolt (100+ landings), a Super Cub with 180hp, a 260hp Piper Pawnee (20+ hours), a Schweizer 2-32 (250+ hours), and my little Cessna 150.
+
+I am especially comfortable in the Van's Aircraft family, particularly taildraggers.
+
+[My view-only Logbook.](https://docs.google.com/spreadsheets/d/1PWKcVOXc9lfvQkq4rRFOF-cIuQJsQs8d8ZuA_t9QmBw/edit?usp=sharing)
+
+Email `brooksmershon at gmail dot come` to discuss details. I look forward to working with you.
 
 ![RV-6](https://github.com/bmershon/flight-instruction/raw/master/images/44147206140_c562599f63_c.jpg)
 ![Steen Skybolt](https://github.com/bmershon/flight-instruction/raw/master/images/49524180537_9254afc2d8_c.jpg)
@@ -34,5 +36,3 @@ Here's some of my stats:
 - 25 hours and 100+ landings in Skybolt 540
 - 33+ hours Super Cub 180hp (150+ landings)
 - 20+ hours Piper Pawnee
-
-[My view-only Logbook.](https://docs.google.com/spreadsheets/d/1PWKcVOXc9lfvQkq4rRFOF-cIuQJsQs8d8ZuA_t9QmBw/edit?usp=sharing)
