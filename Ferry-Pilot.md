@@ -4,7 +4,7 @@ I am especially comfortable in the Van's Aircraft family, particularly taildragg
 
 [My view-only Logbook.](https://docs.google.com/spreadsheets/d/1PWKcVOXc9lfvQkq4rRFOF-cIuQJsQs8d8ZuA_t9QmBw/edit?usp=sharing)
 
-Email `brooksmershon at gmail dot come` to discuss details. I look forward to working with you.
+Email `brooksmershon at gmail dot com` to discuss details. I look forward to working with you.
 
 ![RV-6](https://github.com/bmershon/flight-instruction/raw/master/images/44147206140_c562599f63_c.jpg)
 ![Steen Skybolt](https://github.com/bmershon/flight-instruction/raw/master/images/49524180537_9254afc2d8_c.jpg)
@@ -24,12 +24,11 @@ Here's some of my stats:
 - Instrument Airplane
 - CFI-GLIDER
 - Experienced commercial glider and tow pilot
-- 1,000 hours total time
-- Roughly 500 hours per year
+- Roughly 500 hours per year in 2019
 - Average 90 day hours: 90 hours
-- 35 + makes and models
-- 970 hours total time
-- 400+ hours tailwheel
+- **35 + makes and models**
+- **970 hours total time**
+- **400+ hours tailwheel**
 - Average tailwheel 90 day currency: 90
 - 820 glider landings since 2017
 - 290 hours in my previously owned RV-6
