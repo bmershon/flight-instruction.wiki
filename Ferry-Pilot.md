@@ -1,14 +1,15 @@
+I am fortunate to be able to commit aviation almost every day. Usually in many different makes and models of fun general aviation aircraft, including high performance experimental aircraft... especially taildraggers.
 
+I am available for ferrying light piston single-engine aircraft and particularly delighted and comfortable in demanding experimental aircraft. Especially experimental tailwheel aircraft.
 
-I am fortunate to be able to touch a lot of different types of small General Aviation aircraft and fly nearly every day.
-
-I am available for ferrying general aviation aircraft and particularly enjoy and feel at home in light tailwheel aircraft like the Van's Aircraft family, Super Cubs, and most recently biplanes such as the Steen Skybolt.
+Here are some photos of the main toys I regularly fly, including a previously owned RV-6 (290 hours), a currently owned Skybotl (25+ hours), a Super Cub with 180hp
 
 Here's some of my stats:
 
 - Commercial ASEL, GLIDER
 - Instrument Airplane
 - CFI-GLIDER
+- Experienced commercial glider and tow pilot
 - 1,000 hours total time
 - Roughly 500 hours per year
 - Average 90 day hours: 90 hours
