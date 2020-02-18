@@ -13,6 +13,11 @@ Here are some photos of the main toys I regularly fly, including a previously ow
 
 Here's some of my stats:
 
+- 26 years old
+- 5' 8"
+- 150 lbs
+- First Class Medical
+- _B.S. Computer Science_ Duke University 2016
 - Commercial ASEL, GLIDER
 - Instrument Airplane
 - CFI-GLIDER
