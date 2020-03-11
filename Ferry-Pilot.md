@@ -15,23 +15,22 @@ Email `brooksmershon at gmail dot com` to discuss details. I look forward to wor
 
 Here's some of my stats:
 
-- 26 years old
-- 5' 8"
-- 150 lbs
-- First Class Medical
-- _B.S. Computer Science_ Duke University 2016
 - Commercial ASEL, GLIDER
 - Instrument Airplane
 - CFI-GLIDER
+- 26, 5' 8", 150 lbs
+- First Class Medical
+- _B.S. Computer Science_ Duke University 2016
 - Experienced commercial glider and tow pilot
-- Roughly 500 hours per year in 2019
+- 500+ hours per year last 12 months
 - Average 90 day hours: 90 hours
 - **35 + makes and models**
-- **970 hours total time**
+- **1000+ hours total time**
 - **400+ hours tailwheel**
 - Average tailwheel 90 day currency: 90
-- 820 glider landings since 2017
-- 290 hours in my previously owned RV-6
-- 25 hours and 100+ landings in Skybolt 540
-- 33+ hours Super Cub 180hp (150+ landings)
-- 20+ hours Piper Pawnee
+- 820 PIC glider landings since 2017
+- 290+ hours in my previously owned RV-6
+- _456 RV-6 landings as of 3/11/2020_
+- 25+ hours and 120+ landings in Skybolt 540 (new to me end of 2019)
+- 33+ hours Super Cub 180hp (120+ landings)
+- 30+ hours Piper Pawnee
