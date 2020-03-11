@@ -2,7 +2,7 @@ Here are some photos of the main toys I regularly fly, including a previously ow
 
 I am especially comfortable in the Van's Aircraft family, particularly taildraggers.
 
-Just got a Cub or RV and need someone to move it home. I'm your guy.
+Just got a Cub or RV and need someone to move your toy home. I'm your guy.
 
 [My view-only Logbook.](https://docs.google.com/spreadsheets/d/1PWKcVOXc9lfvQkq4rRFOF-cIuQJsQs8d8ZuA_t9QmBw/edit?usp=sharing)
 
