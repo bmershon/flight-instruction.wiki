@@ -33,4 +33,6 @@ Here's some of my stats:
 - _456 RV-6 landings as of 3/11/2020_
 - 25+ hours and 120+ landings in Skybolt 540 (new to me end of 2019)
 - 33+ hours Super Cub 180hp (120+ landings)
+- 50+ hours C150
+- 50+ hours Cherokee Warrior (180hp)
 - 30+ hours Piper Pawnee
