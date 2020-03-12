@@ -1,5 +1,22 @@
 Here are some photos of the main toys I regularly fly, including a previously owned RV-6 (290 hours), a currently owned Skybolt (100+ landings), a Super Cub with 180hp, a 260hp Piper Pawnee (20+ hours), a Schweizer 2-32 (250+ hours), and my little Cessna 150.
 
+Experience breakdown by type:
+
+_Updated 3/11/2020_
+
+| Make/Model    | Hours (PIC)         | Landings (PIC) |
+| ------------- | ------------- | --------|
+| RV-6  | 297  | 463  |
+| Super Cub (180hp)  | 34  |134 |
+| Piper Pawnee (260hp) | 21 | 87 |
+| Schweizer 2-32 (Glider) | 225 | 372 |
+| Skybolt 540 | 28 | 117|
+| Piper Warrior (PA-28) | 57 | 36|
+| Cessna 150 | 57 | 52 |
+
+
+
+
 I am especially comfortable in the Van's Aircraft family, particularly taildraggers.
 
 Just got a Cub or RV and need someone to move your toy home. I'm your guy.
