@@ -3,7 +3,7 @@
 
 On this page you will find photos of the main aircraft in which I am very current.
 
-I specialize in Van's Aircraft models and feel particularly comfortable flying taildragger versions. I flew my own RV-6 from May 2018 until October 2019, accumulating approximately 290+ hours while having the opportunity to fly camp at Oshkosh 2019 and attend the 2018 and 2019 Reno Air Races, flying from KLMO (Denver) to Reno Tahoe over the Continental Divide.
+I specialize in Van's Aircraft models and feel particularly comfortable flying taildragger versions. I flew my own RV-6 from May 2018 until October 2019, accumulating approximately 290+ hours while having the opportunity to camp with it at EAA Airventure (OSHKOSH) 2019 as well as attend the 2018 and 2019 Reno Air Races, flying from KLMO (Denver) to Reno Tahoe over the Continental Divide. I flew my RV-6 from Denver to Philadelphia Pennsylvania and back in 2018 to visit my family (and it was one of the best adventures I've ever done).
 
 In addition to the RV family, I have 34+ hours and counting in a 180hp Super Cub. Toe brakes.
 
