@@ -67,18 +67,30 @@ Here's some of my stats:
 
 ## How much?
 
-Expect $250 to $400 per travel day depending on the make/model and specifics of the job.
+**Expect 50 to 00 per travel day depending on the make/model and specifics of the job.**
 
 You pay airfare, hotels, hangars needed along the way for weather (hail!), and ground transport needed to get from plane to hotel and back again. Uber and Lyft are cheap services.
 
 **Venmo and Paypal** work great.
 
-50% deposit required on expected travel days in order for me to leave Denver International (DEN).
+**50% deposit required on expected travel days** in order for me to leave Denver International (DEN).
 
 ## How long?
 
 I leave DEN international and return to DEN international. Please send me your own ideas if you have them, but I will otherwise be happy to discuss my plan that I form once I have your destination airline airports and the airports from which the aircraft to be ferried will be picked up and dropped off.
 
+## Insurance
+
+I need to be a **named pilot** on your insurance policy and receive proof of the status of the insurance before I fly. Meeting open pilot requirements is not sufficient.
+
 ## References
 
 Available upon request.
+
+## Contact
+
+Please give me as much info as you can so I can make a good preliminary assessment of cost.
+
+Please send pictures of the aircraft.
+
+brooksmershon@gmail.com
