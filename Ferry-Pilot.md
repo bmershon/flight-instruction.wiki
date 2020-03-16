@@ -1,5 +1,7 @@
 ## About Me
 
+### [My view-only Logbook.](https://docs.google.com/spreadsheets/d/1PWKcVOXc9lfvQkq4rRFOF-cIuQJsQs8d8ZuA_t9QmBw/edit?usp=sharing)
+
 ![Brooks](https://user-images.githubusercontent.com/3190945/76773861-c524bb80-6768-11ea-9cba-09448db5d9db.jpg)
 
 ![Brooks](https://user-images.githubusercontent.com/3190945/76773876-c9e96f80-6768-11ea-9823-c67ea4628063.jpg)
@@ -28,8 +30,6 @@ _Updated March 2020_
 | Skybolt 540 | 28 | 117|
 | Piper Warrior (PA-28) | 57 | 36|
 | Cessna 150 | 57 | 52 |
-
-[My view-only Logbook.](https://docs.google.com/spreadsheets/d/1PWKcVOXc9lfvQkq4rRFOF-cIuQJsQs8d8ZuA_t9QmBw/edit?usp=sharing)
 
 Email `brooksmershon at gmail dot com` to discuss details. I look forward to working with you.
 
