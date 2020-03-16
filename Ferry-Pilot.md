@@ -12,11 +12,11 @@ My current daily driver is a Lycoming 540 powered Skybolt. Big, heavy, fast, low
 
 In addition to the RV family, I have 34+ hours and counting in a 180hp Super Cub. Toe brakes. My composite experience has me comfortable in a fairly wide range of aircraft in high density altitude environments. My extensive glider experience gained in Boulder Colorado has taught me a great deal about Mountain flying. I am familiar with the use of Mountain High pulse-demand oxygen systems for high altitude soaring and crossing the Continental Divide in powered aircraft.
 
-If you just found yourself purchasing an RV, Citabria, Decathlon, Super Cub, Luscombe, Champ, or something else in a similar vein, I'm your guy.
+_If you just found yourself purchasing an RV, Citabria, Decathlon, Super Cub, Luscombe, Champ, or something else in a similar vein, I'm your guy._
 
 Experience breakdown by type:
 
-_Updated 3/11/2020_
+_Updated March 2020_
 
 | Make/Model    | Hours (PIC)         | Landings (PIC) |
 | ------------- | ------------- | --------|
