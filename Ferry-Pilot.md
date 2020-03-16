@@ -1,6 +1,6 @@
 ## About Me
 
-### [My view-only Logbook.](https://docs.google.com/spreadsheets/d/1PWKcVOXc9lfvQkq4rRFOF-cIuQJsQs8d8ZuA_t9QmBw/edit?usp=sharing)
+### [My view-only logbook.](https://docs.google.com/spreadsheets/d/1PWKcVOXc9lfvQkq4rRFOF-cIuQJsQs8d8ZuA_t9QmBw/edit?usp=sharing)
 
 ![Brooks](https://user-images.githubusercontent.com/3190945/76773861-c524bb80-6768-11ea-9cba-09448db5d9db.jpg)
 
