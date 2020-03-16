@@ -29,7 +29,7 @@ _Updated 3/11/2020_
 Email `brooksmershon at gmail dot com` to discuss details. I look forward to working with you.
 
 ![RV-6](https://github.com/bmershon/flight-instruction/raw/master/images/44147206140_c562599f63_c.jpg)
-
+![RV-6](https://user-images.githubusercontent.com/3190945/76773217-bf7aa600-6767-11ea-85f7-987260733b79.jpg)
 ![Steen Skybolt](https://github.com/bmershon/flight-instruction/raw/master/images/49524180537_9254afc2d8_c.jpg)
 ![Super Cub](https://github.com/bmershon/flight-instruction/raw/master/images/48234554522_e62bb967e5_c.jpg)
 ![Pawnee 260hp](https://github.com/bmershon/flight-instruction/raw/master/images/26614419878_b287ae547d_c.jpg)
