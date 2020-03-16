@@ -5,7 +5,9 @@ On this page you will find photos of the main aircraft in which I am very curren
 
 I specialize in Van's Aircraft models and feel particularly comfortable flying taildragger versions. I flew my own RV-6 from May 2018 until October 2019, accumulating approximately 290+ hours while having the opportunity to camp with it at EAA Airventure (OSHKOSH) 2019 as well as attend the 2018 and 2019 Reno Air Races, flying from KLMO (Denver) to Reno Tahoe over the Continental Divide. I flew my RV-6 from Denver to Philadelphia Pennsylvania and back in 2018 to visit my family (and it was one of the best adventures I've ever done).
 
-In addition to the RV family, I have 34+ hours and counting in a 180hp Super Cub. Toe brakes.
+My current daily driver is a Lycoming 540 powered Skybolt. Big, heavy, fast, low-visibility on landing.
+
+In addition to the RV family, I have 34+ hours and counting in a 180hp Super Cub. Toe brakes. My composite experience has me comfortable in a fairly wide range of aircraft in high density altitude environments. My extensive glider experience gained in Boulder Colorado has taught me a great deal about Mountain flying. I am familiar with the use of Mountain High pulse-demand oxygen systems for high altitude soaring and crossing the Continental Divide in powered aircraft.
 
 If you just found yourself purchasing an RV, Citabria, Decathlon, Super Cub, Luscombe, Champ, or something else in a similar vein, I'm your guy.
 
@@ -64,7 +66,7 @@ Here's some of my stats:
 
 Expect $250 to $400 per travel day depending on the make/model and specifics of the job.
 
-You pay hotels, hangars needed along the way for weather (hail!), and ground transport needed to get from plane to hotel and back again. Uber and Lyft are cheap services.
+You pay airfare, hotels, hangars needed along the way for weather (hail!), and ground transport needed to get from plane to hotel and back again. Uber and Lyft are cheap services.
 
 **Venmo and Paypal** work great.
 
