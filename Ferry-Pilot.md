@@ -28,6 +28,7 @@ _Updated March 2020_
 ![Steen Skybolt](https://github.com/bmershon/flight-instruction/raw/master/images/49524180537_9254afc2d8_c.jpg)
 ![Super Cub](https://github.com/bmershon/flight-instruction/raw/master/images/48234554522_e62bb967e5_c.jpg)
 ![Pawnee 260hp](https://github.com/bmershon/flight-instruction/raw/master/images/26614419878_b287ae547d_c.jpg)
+![Super Decathlon](https://user-images.githubusercontent.com/3190945/77202903-d6e1c800-6ab4-11ea-8ca6-797dc9615904.jpg)
 ![Schweizer 2-32](https://github.com/bmershon/flight-instruction/raw/master/images/48226787047_010399aec9_c.jpg)
 ![Cessna 150](https://github.com/bmershon/flight-instruction/raw/master/images/IMG_20200215_170619.jpg)
 
