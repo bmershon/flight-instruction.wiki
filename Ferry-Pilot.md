@@ -6,7 +6,7 @@
 
 ![Brooks](https://user-images.githubusercontent.com/3190945/76773876-c9e96f80-6768-11ea-9823-c67ea4628063.jpg)
 
-_If you just found yourself purchasing an RV, Citabria, Decathlon, Super Cub, Luscombe, Champ, or something else in a similar vein, I'm your guy._
+If you just found yourself purchasing an RV, Citabria, Decathlon, Super Cub, Luscombe, Champ, or something else in a similar vein, I'm your guy.
 
 Experience breakdown by type:
 
