@@ -70,7 +70,7 @@ Available upon request.
 
 Please give me as much info as you can so I can make a good preliminary assessment of cost.
 
-Please send pictures of the aircraft.
+Please send pictures of the aircraft along with digitized logbook scans as these are the first things I am going to ask for when you request me to ferry an aircraft on a special ferry permit.
 
 ```
 brooksmershon@gmail.com
