@@ -23,8 +23,6 @@ _Updated March 2020_
 | Piper Warrior (PA-28) | 57 | 36|
 | Cessna 150 | 57 | 52 |
 
-Email `brooksmershon at gmail dot com` to discuss details. I look forward to working with you.
-
 ![RV-6](https://github.com/bmershon/flight-instruction/raw/master/images/44147206140_c562599f63_c.jpg)
 ![RV-6](https://user-images.githubusercontent.com/3190945/76773217-bf7aa600-6767-11ea-85f7-987260733b79.jpg)
 ![Steen Skybolt](https://github.com/bmershon/flight-instruction/raw/master/images/49524180537_9254afc2d8_c.jpg)
@@ -74,4 +72,7 @@ Please give me as much info as you can so I can make a good preliminary assessme
 
 Please send pictures of the aircraft.
 
+```
 brooksmershon@gmail.com
+(720)-933-1079
+```
