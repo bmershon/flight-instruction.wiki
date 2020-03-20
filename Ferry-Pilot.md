@@ -41,7 +41,7 @@ Email `brooksmershon at gmail dot com` to discuss details. I look forward to wor
 ![Schweizer 2-32](https://github.com/bmershon/flight-instruction/raw/master/images/48226787047_010399aec9_c.jpg)
 ![Cessna 150](https://github.com/bmershon/flight-instruction/raw/master/images/IMG_20200215_170619.jpg)
 
-Here's some of my stats:
+## My Stats
 
 - Commercial ASEL, GLIDER
 - Instrument Airplane
@@ -67,7 +67,7 @@ Here's some of my stats:
 
 ## How much?
 
-**Expect 50 to 00 per travel day depending on the make/model and specifics of the job.**
+**Expect $200 to $400 per travel day depending on the make/model and specifics of the job.**
 
 You pay airfare, hotels, hangars needed along the way for weather (hail!), and ground transport needed to get from plane to hotel and back again. Uber and Lyft are cheap services.
 
