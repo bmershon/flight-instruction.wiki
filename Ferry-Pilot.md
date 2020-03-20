@@ -48,6 +48,8 @@ _Updated March 2020_
 
 **Expect $200 to $400 per travel day depending on the make/model and specifics of the job.**
 
+Keep in mind the current status of domestic air travel in the U.S. during the COVID-19 pandemic.
+
 You pay airfare, hotels, hangars needed along the way for weather (hail!), and ground transport needed to get from plane to hotel and back again. Uber and Lyft are cheap services.
 
 **Venmo and Paypal** work great.
