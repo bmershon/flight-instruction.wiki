@@ -1,5 +1,7 @@
 ## About Brooks
 
+**[Google Form for Ferry Inquiries](https://forms.gle/6e7WitcweZfbxzgMA)**
+
 ### [My view-only logbook.](https://docs.google.com/spreadsheets/d/1PWKcVOXc9lfvQkq4rRFOF-cIuQJsQs8d8ZuA_t9QmBw/edit?usp=sharing)
 
 ![Brooks](https://user-images.githubusercontent.com/3190945/76773861-c524bb80-6768-11ea-9cba-09448db5d9db.jpg)
@@ -74,6 +76,8 @@ Available upon request.
 Please give me as much info as you can so I can make a good preliminary assessment of cost.
 
 Please send pictures of the aircraft along with digitized logbook scans as these are the first things I am going to ask for when you request me to ferry an aircraft on a special ferry permit.
+
+[Send Inquiries Here](https://forms.gle/6e7WitcweZfbxzgMA)
 
 ```
 brooksmershon@gmail.com
