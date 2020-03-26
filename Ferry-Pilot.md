@@ -83,7 +83,7 @@ Please give me as much info as you can so I can make a good preliminary assessme
 
 Please send pictures of the aircraft along with digitized logbook scans as these are the first things I am going to ask for when you request me to ferry an aircraft on a special ferry permit.
 
-[Send Inquiries Here](https://forms.gle/6e7WitcweZfbxzgMA)
+[Send Inquiries Here.](https://forms.gle/6e7WitcweZfbxzgMA)
 
 ```
 brooksmershon@gmail.com
