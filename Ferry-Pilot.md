@@ -1,3 +1,7 @@
+# COVID-19 Update
+
+Bookings for ferry gits April 18th 2020 onward due to mandates made by Boulder County.
+
 ## About Brooks
 
 - Commercial ASEL, GLIDER
