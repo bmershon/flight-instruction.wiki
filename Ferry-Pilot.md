@@ -40,7 +40,7 @@ _Updated March 2020_
 | Piper Pawnee (260hp) | 21 | 87 |
 | Decathlon | 10+ | 30+ |
 | Schweizer 2-32 (Glider) | 225 | 372 |
-| Skybolt 540 | 28 | 117|
+| Skybolt 540 | 32 | 130|
 | Piper Warrior (PA-28) | 57 | 36|
 | Cessna 150 | 57 | 52 |
 
