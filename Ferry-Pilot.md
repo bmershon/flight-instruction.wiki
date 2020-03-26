@@ -18,7 +18,8 @@ Bookings for ferry jobs April 18th 2020 onward due to mandates made by Boulder C
 - _B.S. Computer Science_ Duke University 2016
 - Experienced commercial glider and tow pilot
 - _820 PIC glider landings since 2017_
-- 2,100+ total landings.
+- Attended Reno Air Races 2018 and 2019 in RV-6 (Denver to Reno Tahoe airport, over the rockies).
+- Attended Oshkosh 2019, homebuilt camping, with RV-6 (pictured on this page).
 - Own and operate Skybolt 540 and Cessna 150L
 - Previously owned RV-6
 
