@@ -1,6 +1,8 @@
 # COVID-19 Update
 
-Bookings for ferry gits April 18th 2020 onward due to mandates made by Boulder County.
+Bookings for ferry jobs April 18th 2020 onward due to mandates made by Boulder County. I look forward to helping you get your aircraft moved as soon as it becomes safe and responsible to do so in light of the current events.
+
+[Please email or call to discuss.]()
 
 ## About Brooks
 
