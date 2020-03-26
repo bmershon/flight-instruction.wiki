@@ -25,8 +25,6 @@ Bookings for ferry jobs April 18th 2020 onward due to mandates made by Boulder C
 
 ### [My view-only logbook](https://docs.google.com/spreadsheets/d/1PWKcVOXc9lfvQkq4rRFOF-cIuQJsQs8d8ZuA_t9QmBw/edit?usp=sharing)
 
-![Brooks](https://user-images.githubusercontent.com/3190945/76773861-c524bb80-6768-11ea-9cba-09448db5d9db.jpg)
-
 ![Brooks](https://user-images.githubusercontent.com/3190945/76773876-c9e96f80-6768-11ea-9823-c67ea4628063.jpg)
 
 If you just found yourself purchasing an RV, Citabria, Decathlon, Super Cub, Luscombe, Champ, or something else in a similar vein, I'm your guy.
