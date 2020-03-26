@@ -13,7 +13,7 @@ Bookings for ferry jobs April 18th 2020 onward due to mandates made by Boulder C
 - **1020+ hours total time**
 - **400+ hours tailwheel**
 - **520+ hours per year last 12 months**
-- **35 + makes and models**
+- **35+ makes and models**
 - **63+ airports**
 - 26 Male, 5' 8", 150 lbs
 - _B.S. Computer Science_ Duke University 2016
