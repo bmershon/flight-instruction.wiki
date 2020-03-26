@@ -9,15 +9,17 @@ Bookings for ferry jobs April 18th 2020 onward due to mandates made by Boulder C
 - Commercial ASEL, GLIDER
 - Instrument Airplane
 - CFI-GLIDER
-- **1000+ hours total time**
+- First Class Medical
+- **1020+ hours total time**
 - **400+ hours tailwheel**
 - **520+ hours per year last 12 months**
+- **35 + makes and models**
 - 26 Male, 5' 8", 150 lbs
-- First Class Medical
 - _B.S. Computer Science_ Duke University 2016
 - Experienced commercial glider and tow pilot
-- **35 + makes and models**
 - _820 PIC glider landings since 2017_
+- Own and operate Skybolt 540 and Cessna 150L
+- Previously owned RV-6
 
 ### [Google Form for Ferry Inquiries](https://forms.gle/6e7WitcweZfbxzgMA)
 
