@@ -1,5 +1,18 @@
 ## About Brooks
 
+- Commercial ASEL, GLIDER
+- Instrument Airplane
+- CFI-GLIDER
+- **1000+ hours total time**
+- **400+ hours tailwheel**
+- **520+ hours per year last 12 months**
+- 26 Male, 5' 8", 150 lbs
+- First Class Medical
+- _B.S. Computer Science_ Duke University 2016
+- Experienced commercial glider and tow pilot
+- **35 + makes and models**
+- _820 PIC glider landings since 2017_
+
 ### [Google Form for Ferry Inquiries](https://forms.gle/6e7WitcweZfbxzgMA)
 
 ### [My view-only logbook](https://docs.google.com/spreadsheets/d/1PWKcVOXc9lfvQkq4rRFOF-cIuQJsQs8d8ZuA_t9QmBw/edit?usp=sharing)
@@ -33,19 +46,6 @@ _Updated March 2020_
 ![Super Decathlon](https://user-images.githubusercontent.com/3190945/77202903-d6e1c800-6ab4-11ea-8ca6-797dc9615904.jpg)
 ![Schweizer 2-32](https://github.com/bmershon/flight-instruction/raw/master/images/48226787047_010399aec9_c.jpg)
 ![Cessna 150](https://github.com/bmershon/flight-instruction/raw/master/images/IMG_20200215_170619.jpg)
-
-- Commercial ASEL, GLIDER
-- Instrument Airplane
-- CFI-GLIDER
-- **1000+ hours total time**
-- **400+ hours tailwheel**
-- **520+ hours per year last 12 months**
-- 26 Male, 5' 8", 150 lbs
-- First Class Medical
-- _B.S. Computer Science_ Duke University 2016
-- Experienced commercial glider and tow pilot
-- **35 + makes and models**
-- _820 PIC glider landings since 2017_
 
 ## How much?
 
