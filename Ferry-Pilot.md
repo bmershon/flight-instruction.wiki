@@ -19,7 +19,7 @@ Ferry jobs during the developing COVID-19 pandemic will necessarily require care
 - B.S. Computer Science from Duke University 2016
 - Experienced commercial glider and tow pilot (260hp Pawnee, 180hp Super Cub)
 - _820+ PIC glider landings since 2017_
-- Attended Reno Air Races 2018 and 2019 in RV-6 (Denver to Reno Tahoe airport, over the rockies)
+- Attended Reno Air Races 2018 and 2019 in my RV-6 with a Mountain High Oxygen System
 - Attended Oshkosh 2019, homebuilt camping, with RV-6 (pictured on this page)
 - Own and operate Skybolt 540 and Cessna 150L
 - Previously owned RV-6
