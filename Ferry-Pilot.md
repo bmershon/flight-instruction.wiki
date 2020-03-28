@@ -16,7 +16,7 @@ Ferry jobs during the developing COVID-19 pandemic will necessarily require care
 - **35+ makes and models**
 - **63+ airports**
 - 26 Male, 5' 8", 150 lbs
-- B.S. Computer Science Duke University 2016
+- B.S. Computer Science from Duke University 2016
 - Experienced commercial glider and tow pilot
 - _820 PIC glider landings since 2017_
 - Attended Reno Air Races 2018 and 2019 in RV-6 (Denver to Reno Tahoe airport, over the rockies)
