@@ -41,7 +41,7 @@ _Updated March 2020_
 | RV-6  | 297  | 463  |
 | Super Cub (180hp)  | 34  |134 |
 | Piper Pawnee (260hp) | 21 | 87 |
-| Decathlon | 10+ | 30+ |
+| Decathlon | 6+ | 20+ |
 | Schweizer 2-32 (Glider) | 225 | 372 |
 | Skybolt 540 | 32 | 130|
 | Piper Warrior (PA-28) | 57 | 36|
