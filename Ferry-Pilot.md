@@ -1,6 +1,6 @@
 # COVID-19 Update
 
-Ferry jobs during the developing COVID-19 pandemic will necessarily require careful attention paid to domestic travel restrictions. I am not currently taking any ferry jobs to or from Canada, due to COVID-19 related restrictions. FAA official messaging and local travel restrictions suggest that I am able to conduct ferry services within the U.S. while taking reasonable precautions. I use my own mask and gloves during critical phases of travel.
+Ferry jobs during the developing COVID-19 pandemic will necessarily require careful attention paid to domestic travel restrictions. I am not currently taking any ferry jobs to or from Canada, due to COVID-19 related restrictions. FAA official messaging and local travel restrictions suggest that I am able to conduct ferry services within the U.S. while taking reasonable precautions. I use my own mask and gloves during critical phases of travel for both my protection and the protection of others.
 
 [Please email or call to discuss.](https://github.com/bmershon/flight-instruction/wiki/Ferry-Pilot#contact)
 
