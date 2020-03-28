@@ -1,6 +1,6 @@
 # COVID-19 Update
 
-Bookings for ferry jobs April 18th 2020 onward due to mandates made by Boulder County. I look forward to helping you get your aircraft moved as soon as it becomes safe and responsible to do so in light of the current events.
+Ferry jobs during the developing COVID-19 pandemic will necessarily require careful attention paid to domestic travel restrictions. I am not currently taking any ferry jobs to or from Canada, due to COVID-19 related restrictions.
 
 [Please email or call to discuss.](https://github.com/bmershon/flight-instruction/wiki/Ferry-Pilot#contact)
 
